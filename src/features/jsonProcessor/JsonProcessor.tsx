@@ -100,7 +100,10 @@ export default function JsonProcessor() {
             <FileUploadButton onFileLoaded={(contents) => setInput(contents)} />
           }
           footer={
-            <StatusStrip kind={inputStatus.kind} message={inputStatus.message} />
+            <StatusStrip
+              kind={inputStatus.kind}
+              message={inputStatus.message}
+            />
           }
         />
 
@@ -108,6 +111,7 @@ export default function JsonProcessor() {
           title={outputTitle}
           value={output}
           readOnly
+          searchTarget="output"
           placeholder="Transformed JSON will appear here…"
           collapsed={outputCollapsed}
           onToggleCollapse={() => setOutputCollapsed((c) => !c)}

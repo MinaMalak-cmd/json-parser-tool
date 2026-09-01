@@ -1,0 +1,4382 @@
+{
+  "meta": {
+    "generatedAt": "2026-07-01T12:00:00Z",
+    "schemaVersion": "3.2.0",
+    "source": "json-studio/sample-generator",
+    "runtimeConfig": "{\"featureFlags\":{\"newEditor\":true,\"betaExport\":false,\"aiHints\":true},\"limits\":{\"maxUploadMb\":10,\"maxDepth\":64},\"regions\":[\"us-east-1\",\"eu-central-1\",\"ap-southeast-2\"]}"
+  },
+  "organization": {
+    "id": "org-9a5bfffb",
+    "name": "Globex Studios",
+    "foundedYear": 2014,
+    "departments": [
+      {
+        "id": "dept-platform",
+        "name": "Platform",
+        "budget": "{\"currency\":\"USD\",\"annual\":3120000,\"spent\":2127000,\"quarters\":[92,70,76,69]}",
+        "headcount": 9,
+        "employees": [
+          {
+            "id": 1000,
+            "uuid": "000003e8-0000-4000-8000-000000001b58",
+            "name": "Ada Torvalds",
+            "email": "ada.torvalds@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2023-02-10",
+            "salary": 164000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":42569,\"geo\":[-43.8607,-142.3541]},\"skills\":[\"figma\",\"figma\",\"python\",\"rust\",\"figma\"],\"yearsExperience\":1,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1000\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1000-0",
+                "name": "Growth Launch",
+                "completion": 0.77,
+                "tags": [
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1001,
+            "uuid": "000003e9-0000-4000-8000-000000001b5f",
+            "name": "Ada Hamilton",
+            "email": "ada.hamilton@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2015-02-27",
+            "salary": 98000,
+            "profile": "{\"address\":{\"city\":\"Seoul\",\"zip\":83150,\"geo\":[-48.6011,120.9361]},\"skills\":[\"terraform\",\"react\",\"figma\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1001\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1001-0",
+                "name": "Security Cleanup",
+                "completion": 0.58,
+                "tags": [
+                  "kubernetes",
+                  "kubernetes",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1001-1",
+                "name": "Growth Revamp",
+                "completion": 0.9,
+                "tags": [
+                  "node",
+                  "aws",
+                  "node"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1002,
+            "uuid": "000003ea-0000-4000-8000-000000001b66",
+            "name": "Barbara Turing",
+            "email": "barbara.turing@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2016-09-15",
+            "salary": 182000,
+            "profile": "{\"address\":{\"city\":\"Nairobi\",\"zip\":99481,\"geo\":[-13.7104,-43.3036]},\"skills\":[\"kubernetes\",\"go\",\"typescript\"],\"yearsExperience\":16,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1002\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1002-0",
+                "name": "Data Launch",
+                "completion": 0.23,
+                "tags": [
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1002-1",
+                "name": "Security Migration",
+                "completion": 0.99,
+                "tags": [
+                  "kubernetes",
+                  "react",
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1002-2",
+                "name": "Security Launch",
+                "completion": 0.12,
+                "tags": [
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1003,
+            "uuid": "000003eb-0000-4000-8000-000000001b6d",
+            "name": "Radia Liskov",
+            "email": "radia.liskov@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2015-12-27",
+            "salary": 158000,
+            "profile": "{\"address\":{\"city\":\"Toronto\",\"zip\":21525,\"geo\":[-7.7216,-155.6372]},\"skills\":[\"go\",\"postgres\",\"graphql\",\"typescript\",\"react\"],\"yearsExperience\":11,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1003\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1003-0",
+                "name": "Security Launch",
+                "completion": 0.52,
+                "tags": [
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1003-1",
+                "name": "Platform Migration",
+                "completion": 0.99,
+                "tags": [
+                  "node",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1003-2",
+                "name": "Growth Cleanup",
+                "completion": 0.89,
+                "tags": [
+                  "typescript"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1004,
+            "uuid": "000003ec-0000-4000-8000-000000001b74",
+            "name": "Margaret Berners-Lee",
+            "email": "margaret.bernerslee@example.com",
+            "role": "designer",
+            "active": false,
+            "startDate": "2016-05-02",
+            "salary": 191000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":25308,\"geo\":[-84.2694,-92.4492]},\"skills\":[\"python\",\"node\"],\"yearsExperience\":16,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/margaret1004\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1004-0",
+                "name": "Infrastructure Revamp",
+                "completion": 0.7,
+                "tags": [
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1005,
+            "uuid": "000003ed-0000-4000-8000-000000001b7b",
+            "name": "Katherine Ritchie",
+            "email": "katherine.ritchie@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2020-11-24",
+            "salary": 194000,
+            "profile": "{\"address\":{\"city\":\"Oslo\",\"zip\":70394,\"geo\":[-16.1163,-67.6433]},\"skills\":[\"aws\",\"figma\",\"go\",\"typescript\"],\"yearsExperience\":2,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1005\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1005-0",
+                "name": "Platform Migration",
+                "completion": 0.4,
+                "tags": [
+                  "python"
+                ]
+              },
+              {
+                "projectId": "proj-1005-1",
+                "name": "Mobile Cleanup",
+                "completion": 0.84,
+                "tags": [
+                  "kubernetes",
+                  "typescript",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1005-2",
+                "name": "Security Migration",
+                "completion": 0.16,
+                "tags": [
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1005-3",
+                "name": "Payments Cleanup",
+                "completion": 0.08,
+                "tags": [
+                  "postgres"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-payments",
+        "name": "Payments",
+        "budget": "{\"currency\":\"USD\",\"annual\":1086000,\"spent\":780000,\"quarters\":[1,15,85,75]}",
+        "headcount": 7,
+        "employees": [
+          {
+            "id": 1006,
+            "uuid": "000003ee-0000-4000-8000-000000001b82",
+            "name": "Radia Ritchie",
+            "email": "radia.ritchie@example.com",
+            "role": "manager",
+            "active": false,
+            "startDate": "2017-06-21",
+            "salary": 86000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":10450,\"geo\":[-81.9013,-166.7383]},\"skills\":[\"graphql\",\"node\",\"postgres\"],\"yearsExperience\":14,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1006\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1006-0",
+                "name": "Infrastructure Launch",
+                "completion": 0.88,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1006-1",
+                "name": "Platform V2",
+                "completion": 0.52,
+                "tags": [
+                  "rust",
+                  "graphql",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1006-2",
+                "name": "Design Systems Revamp",
+                "completion": 0.07,
+                "tags": [
+                  "rust",
+                  "go"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1007,
+            "uuid": "000003ef-0000-4000-8000-000000001b89",
+            "name": "Grace Thompson",
+            "email": "grace.thompson@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2023-09-19",
+            "salary": 123000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":31479,\"geo\":[-6.5481,-15.8348]},\"skills\":[\"kubernetes\",\"postgres\"],\"yearsExperience\":17,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/grace1007\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1007-0",
+                "name": "Design Systems Cleanup",
+                "completion": 0.97,
+                "tags": [
+                  "kubernetes"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1008,
+            "uuid": "000003f0-0000-4000-8000-000000001b90",
+            "name": "Barbara Lamarr",
+            "email": "barbara.lamarr@example.com",
+            "role": "architect",
+            "active": true,
+            "startDate": "2017-03-18",
+            "salary": 154000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":97172,\"geo\":[-82.888,-124.3169]},\"skills\":[\"react\",\"terraform\",\"rust\",\"kubernetes\"],\"yearsExperience\":11,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1008\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1008-0",
+                "name": "Mobile Cleanup",
+                "completion": 0.91,
+                "tags": [
+                  "react",
+                  "terraform",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1008-1",
+                "name": "Design Systems Revamp",
+                "completion": 0.86,
+                "tags": [
+                  "rust",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1008-2",
+                "name": "Growth Launch",
+                "completion": 0.93,
+                "tags": [
+                  "go"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1009,
+            "uuid": "000003f1-0000-4000-8000-000000001b97",
+            "name": "Katherine Liskov",
+            "email": "katherine.liskov@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2017-12-08",
+            "salary": 122000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":75707,\"geo\":[47.7465,145.3105]},\"skills\":[\"rust\",\"rust\"],\"yearsExperience\":5,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1009\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1009-0",
+                "name": "Mobile Migration",
+                "completion": 0.59,
+                "tags": [
+                  "node",
+                  "postgres",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1009-1",
+                "name": "Infrastructure Launch",
+                "completion": 0.02,
+                "tags": [
+                  "react",
+                  "node",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1009-2",
+                "name": "Design Systems Revamp",
+                "completion": 0.98,
+                "tags": [
+                  "kubernetes",
+                  "kubernetes"
+                ]
+              },
+              {
+                "projectId": "proj-1009-3",
+                "name": "Growth Migration",
+                "completion": 0.45,
+                "tags": [
+                  "terraform"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1010,
+            "uuid": "000003f2-0000-4000-8000-000000001b9e",
+            "name": "Anita Lovelace",
+            "email": "anita.lovelace@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2018-05-03",
+            "salary": 184000,
+            "profile": "{\"address\":{\"city\":\"Oslo\",\"zip\":40053,\"geo\":[23.3337,90.0903]},\"skills\":[\"kubernetes\",\"figma\",\"terraform\",\"python\",\"figma\"],\"yearsExperience\":4,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/anita1010\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1010-0",
+                "name": "Infrastructure V2",
+                "completion": 0.79,
+                "tags": [
+                  "typescript",
+                  "go",
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1010-1",
+                "name": "Infrastructure Migration",
+                "completion": 0.89,
+                "tags": [
+                  "python",
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1011,
+            "uuid": "000003f3-0000-4000-8000-000000001ba5",
+            "name": "Ada Thompson",
+            "email": "ada.thompson@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2015-05-09",
+            "salary": 207000,
+            "profile": "{\"address\":{\"city\":\"Oslo\",\"zip\":87946,\"geo\":[-68.7799,-30.6561]},\"skills\":[\"figma\",\"rust\",\"react\",\"terraform\"],\"yearsExperience\":20,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1011\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1011-0",
+                "name": "Design Systems Cleanup",
+                "completion": 0.34,
+                "tags": [
+                  "go"
+                ]
+              },
+              {
+                "projectId": "proj-1011-1",
+                "name": "Platform Launch",
+                "completion": 0.73,
+                "tags": [
+                  "go",
+                  "typescript",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1011-2",
+                "name": "Infrastructure Migration",
+                "completion": 0.99,
+                "tags": [
+                  "graphql",
+                  "python",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1011-3",
+                "name": "Payments Revamp",
+                "completion": 0.96,
+                "tags": [
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1012,
+            "uuid": "000003f4-0000-4000-8000-000000001bac",
+            "name": "Katherine Lamarr",
+            "email": "katherine.lamarr@example.com",
+            "role": "analyst",
+            "active": false,
+            "startDate": "2016-05-09",
+            "salary": 98000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":57140,\"geo\":[62.8285,-51.712]},\"skills\":[\"python\",\"typescript\"],\"yearsExperience\":10,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1012\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1012-0",
+                "name": "Payments V2",
+                "completion": 0,
+                "tags": [
+                  "terraform"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1013,
+            "uuid": "000003f5-0000-4000-8000-000000001bb3",
+            "name": "Barbara Borg",
+            "email": "barbara.borg@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2016-04-05",
+            "salary": 208000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":92167,\"geo\":[58.9103,92.106]},\"skills\":[\"kubernetes\",\"graphql\",\"figma\",\"aws\"],\"yearsExperience\":17,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1013\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1013-0",
+                "name": "Payments Launch",
+                "completion": 0.02,
+                "tags": [
+                  "node",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1013-1",
+                "name": "Infrastructure Cleanup",
+                "completion": 0.71,
+                "tags": [
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1013-2",
+                "name": "Platform V2",
+                "completion": 0.76,
+                "tags": [
+                  "terraform",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1013-3",
+                "name": "Security Migration",
+                "completion": 0.9,
+                "tags": [
+                  "figma"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-growth",
+        "name": "Growth",
+        "budget": "{\"currency\":\"USD\",\"annual\":3907000,\"spent\":3118000,\"quarters\":[82,53,49,60]}",
+        "headcount": 10,
+        "employees": [
+          {
+            "id": 1014,
+            "uuid": "000003f6-0000-4000-8000-000000001bba",
+            "name": "Tim Lamarr",
+            "email": "tim.lamarr@example.com",
+            "role": "architect",
+            "active": false,
+            "startDate": "2017-11-12",
+            "salary": 215000,
+            "profile": "{\"address\":{\"city\":\"Seoul\",\"zip\":27050,\"geo\":[24.7878,-51.2698]},\"skills\":[\"graphql\",\"terraform\",\"react\",\"go\",\"terraform\"],\"yearsExperience\":7,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/tim1014\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1014-0",
+                "name": "Payments Launch",
+                "completion": 0.26,
+                "tags": [
+                  "aws",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1014-1",
+                "name": "Data Migration",
+                "completion": 0.15,
+                "tags": [
+                  "kubernetes",
+                  "kubernetes",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1014-2",
+                "name": "Security V2",
+                "completion": 0.1,
+                "tags": [
+                  "postgres"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1015,
+            "uuid": "000003f7-0000-4000-8000-000000001bc1",
+            "name": "Tim Berners-Lee",
+            "email": "tim.bernerslee@example.com",
+            "role": "designer",
+            "active": true,
+            "startDate": "2019-01-13",
+            "salary": 75000,
+            "profile": "{\"address\":{\"city\":\"Nairobi\",\"zip\":81963,\"geo\":[-27.7364,43.3107]},\"skills\":[\"python\",\"go\",\"rust\",\"postgres\"],\"yearsExperience\":10,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/tim1015\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1015-0",
+                "name": "Mobile V2",
+                "completion": 0.46,
+                "tags": [
+                  "typescript",
+                  "aws",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1016,
+            "uuid": "000003f8-0000-4000-8000-000000001bc8",
+            "name": "Katherine Liskov",
+            "email": "katherine.liskov@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2019-10-19",
+            "salary": 70000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":46245,\"geo\":[2.5636,68.4352]},\"skills\":[\"postgres\",\"graphql\",\"node\",\"react\"],\"yearsExperience\":20,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1016\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1016-0",
+                "name": "Payments Launch",
+                "completion": 0.53,
+                "tags": [
+                  "python",
+                  "rust",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1016-1",
+                "name": "Platform Cleanup",
+                "completion": 0.79,
+                "tags": [
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1017,
+            "uuid": "000003f9-0000-4000-8000-000000001bcf",
+            "name": "Linus Borg",
+            "email": "linus.borg@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2016-06-28",
+            "salary": 178000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":96044,\"geo\":[-76.177,-168.1656]},\"skills\":[\"typescript\",\"typescript\",\"kubernetes\",\"typescript\"],\"yearsExperience\":1,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/linus1017\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1017-0",
+                "name": "Infrastructure V2",
+                "completion": 0.47,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1017-1",
+                "name": "Data Revamp",
+                "completion": 0.98,
+                "tags": [
+                  "react"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1018,
+            "uuid": "000003fa-0000-4000-8000-000000001bd6",
+            "name": "Alan Thompson",
+            "email": "alan.thompson@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2022-04-17",
+            "salary": 130000,
+            "profile": "{\"address\":{\"city\":\"Toronto\",\"zip\":59334,\"geo\":[70.2292,150.075]},\"skills\":[\"react\",\"postgres\",\"rust\",\"python\",\"typescript\"],\"yearsExperience\":15,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/alan1018\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1018-0",
+                "name": "Data Revamp",
+                "completion": 0.39,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1018-1",
+                "name": "Design Systems Migration",
+                "completion": 0.95,
+                "tags": [
+                  "figma",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1018-2",
+                "name": "Growth V2",
+                "completion": 0.18,
+                "tags": [
+                  "react",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1018-3",
+                "name": "Data Cleanup",
+                "completion": 0.72,
+                "tags": [
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1019,
+            "uuid": "000003fb-0000-4000-8000-000000001bdd",
+            "name": "Edsger Hopper",
+            "email": "edsger.hopper@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2015-04-11",
+            "salary": 184000,
+            "profile": "{\"address\":{\"city\":\"Nairobi\",\"zip\":61366,\"geo\":[48.8076,-63.7842]},\"skills\":[\"typescript\",\"node\",\"typescript\",\"graphql\",\"go\"],\"yearsExperience\":13,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/edsger1019\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1019-0",
+                "name": "Infrastructure Launch",
+                "completion": 0.73,
+                "tags": [
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1019-1",
+                "name": "Infrastructure Migration",
+                "completion": 0.41,
+                "tags": [
+                  "typescript",
+                  "typescript"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1020,
+            "uuid": "000003fc-0000-4000-8000-000000001be4",
+            "name": "Guido Lamarr",
+            "email": "guido.lamarr@example.com",
+            "role": "devops",
+            "active": false,
+            "startDate": "2021-10-26",
+            "salary": 107000,
+            "profile": "{\"address\":{\"city\":\"Seoul\",\"zip\":80529,\"geo\":[41.2959,-37.0618]},\"skills\":[\"aws\",\"react\",\"aws\",\"aws\"],\"yearsExperience\":4,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/guido1020\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1020-0",
+                "name": "Infrastructure Launch",
+                "completion": 0.96,
+                "tags": [
+                  "kubernetes",
+                  "python",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1020-1",
+                "name": "Data Cleanup",
+                "completion": 0.6,
+                "tags": [
+                  "rust",
+                  "react",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1020-2",
+                "name": "Growth Revamp",
+                "completion": 0.24,
+                "tags": [
+                  "figma",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1020-3",
+                "name": "Security Revamp",
+                "completion": 0.01,
+                "tags": [
+                  "aws",
+                  "react"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1021,
+            "uuid": "000003fd-0000-4000-8000-000000001beb",
+            "name": "Edsger Turing",
+            "email": "edsger.turing@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2015-06-22",
+            "salary": 186000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":44912,\"geo\":[85.9109,-170.5528]},\"skills\":[\"react\",\"go\",\"terraform\",\"aws\"],\"yearsExperience\":12,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/edsger1021\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1021-0",
+                "name": "Security V2",
+                "completion": 0.97,
+                "tags": [
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1021-1",
+                "name": "Growth V2",
+                "completion": 0.97,
+                "tags": [
+                  "rust",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1021-2",
+                "name": "Infrastructure Cleanup",
+                "completion": 0.94,
+                "tags": [
+                  "python"
+                ]
+              },
+              {
+                "projectId": "proj-1021-3",
+                "name": "Payments Launch",
+                "completion": 0.88,
+                "tags": [
+                  "aws",
+                  "figma",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1022,
+            "uuid": "000003fe-0000-4000-8000-000000001bf2",
+            "name": "Margaret Hopper",
+            "email": "margaret.hopper@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2022-06-07",
+            "salary": 105000,
+            "profile": "{\"address\":{\"city\":\"Nairobi\",\"zip\":95276,\"geo\":[59.165,61.1562]},\"skills\":[\"aws\",\"typescript\",\"aws\",\"graphql\",\"react\"],\"yearsExperience\":7,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/margaret1022\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1022-0",
+                "name": "Mobile Revamp",
+                "completion": 0.77,
+                "tags": [
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1022-1",
+                "name": "Growth Migration",
+                "completion": 0.26,
+                "tags": [
+                  "react",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1022-2",
+                "name": "Growth Launch",
+                "completion": 0.87,
+                "tags": [
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1022-3",
+                "name": "Platform Revamp",
+                "completion": 0.53,
+                "tags": [
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1023,
+            "uuid": "000003ff-0000-4000-8000-000000001bf9",
+            "name": "Linus Torvalds",
+            "email": "linus.torvalds@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2015-04-07",
+            "salary": 108000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":15801,\"geo\":[-52.852,-124.8001]},\"skills\":[\"python\",\"react\"],\"yearsExperience\":19,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/linus1023\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1023-0",
+                "name": "Platform Cleanup",
+                "completion": 0.64,
+                "tags": [
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1023-1",
+                "name": "Design Systems Launch",
+                "completion": 0.15,
+                "tags": [
+                  "typescript",
+                  "kubernetes"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-data",
+        "name": "Data",
+        "budget": "{\"currency\":\"USD\",\"annual\":886000,\"spent\":3412000,\"quarters\":[100,31,75,9]}",
+        "headcount": 11,
+        "employees": [
+          {
+            "id": 1024,
+            "uuid": "00000400-0000-4000-8000-000000001c00",
+            "name": "Alan van Rossum",
+            "email": "alan.vanrossum@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2016-09-11",
+            "salary": 215000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":12722,\"geo\":[47.2027,147.5711]},\"skills\":[\"rust\",\"node\",\"node\",\"node\",\"node\"],\"yearsExperience\":2,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/alan1024\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1024-0",
+                "name": "Design Systems Launch",
+                "completion": 0.9,
+                "tags": [
+                  "go"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1025,
+            "uuid": "00000401-0000-4000-8000-000000001c07",
+            "name": "Anita Hopper",
+            "email": "anita.hopper@example.com",
+            "role": "analyst",
+            "active": false,
+            "startDate": "2017-07-23",
+            "salary": 131000,
+            "profile": "{\"address\":{\"city\":\"Toronto\",\"zip\":77202,\"geo\":[4.2506,-154.6524]},\"skills\":[\"aws\",\"typescript\",\"react\",\"graphql\",\"typescript\"],\"yearsExperience\":2,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/anita1025\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1025-0",
+                "name": "Growth Launch",
+                "completion": 0.3,
+                "tags": [
+                  "python",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1025-1",
+                "name": "Growth Migration",
+                "completion": 0.5,
+                "tags": [
+                  "kubernetes",
+                  "rust",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1025-2",
+                "name": "Security Revamp",
+                "completion": 0.05,
+                "tags": [
+                  "node",
+                  "rust",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1026,
+            "uuid": "00000402-0000-4000-8000-000000001c0e",
+            "name": "Ada Lamarr",
+            "email": "ada.lamarr@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2016-12-03",
+            "salary": 177000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":77022,\"geo\":[38.9785,131.174]},\"skills\":[\"react\",\"react\"],\"yearsExperience\":13,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1026\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1026-0",
+                "name": "Security Cleanup",
+                "completion": 0.71,
+                "tags": [
+                  "rust",
+                  "python"
+                ]
+              },
+              {
+                "projectId": "proj-1026-1",
+                "name": "Platform Launch",
+                "completion": 0.05,
+                "tags": [
+                  "node",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1026-2",
+                "name": "Security Revamp",
+                "completion": 0.84,
+                "tags": [
+                  "python",
+                  "terraform",
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1027,
+            "uuid": "00000403-0000-4000-8000-000000001c15",
+            "name": "Barbara Borg",
+            "email": "barbara.borg@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2019-03-09",
+            "salary": 125000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":41863,\"geo\":[-15.6532,-153.8334]},\"skills\":[\"react\",\"kubernetes\",\"kubernetes\",\"graphql\",\"go\"],\"yearsExperience\":16,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1027\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1027-0",
+                "name": "Data Launch",
+                "completion": 0.56,
+                "tags": [
+                  "typescript",
+                  "terraform",
+                  "kubernetes"
+                ]
+              },
+              {
+                "projectId": "proj-1027-1",
+                "name": "Data Migration",
+                "completion": 0.89,
+                "tags": [
+                  "kubernetes"
+                ]
+              },
+              {
+                "projectId": "proj-1027-2",
+                "name": "Infrastructure Revamp",
+                "completion": 0.48,
+                "tags": [
+                  "postgres",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1027-3",
+                "name": "Payments Migration",
+                "completion": 0.72,
+                "tags": [
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1028,
+            "uuid": "00000404-0000-4000-8000-000000001c1c",
+            "name": "Tim van Rossum",
+            "email": "tim.vanrossum@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2016-03-23",
+            "salary": 63000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":13900,\"geo\":[-37.8586,139.7481]},\"skills\":[\"aws\",\"aws\",\"graphql\"],\"yearsExperience\":2,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/tim1028\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1028-0",
+                "name": "Security Migration",
+                "completion": 0.7,
+                "tags": [
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1028-1",
+                "name": "Security Launch",
+                "completion": 0.03,
+                "tags": [
+                  "python",
+                  "postgres",
+                  "rust"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1029,
+            "uuid": "00000405-0000-4000-8000-000000001c23",
+            "name": "Anita Johnson",
+            "email": "anita.johnson@example.com",
+            "role": "architect",
+            "active": false,
+            "startDate": "2022-10-28",
+            "salary": 86000,
+            "profile": "{\"address\":{\"city\":\"Toronto\",\"zip\":94413,\"geo\":[-48.8261,-105.1706]},\"skills\":[\"typescript\",\"go\",\"rust\",\"go\"],\"yearsExperience\":15,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/anita1029\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1029-0",
+                "name": "Infrastructure V2",
+                "completion": 0.67,
+                "tags": [
+                  "kubernetes",
+                  "node",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1029-1",
+                "name": "Data Migration",
+                "completion": 0.03,
+                "tags": [
+                  "kubernetes"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1030,
+            "uuid": "00000406-0000-4000-8000-000000001c2a",
+            "name": "Dennis Lovelace",
+            "email": "dennis.lovelace@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2022-01-07",
+            "salary": 192000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":30799,\"geo\":[-61.635,-5.3156]},\"skills\":[\"python\",\"rust\",\"terraform\",\"aws\"],\"yearsExperience\":20,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1030\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1030-0",
+                "name": "Mobile Revamp",
+                "completion": 0.45,
+                "tags": [
+                  "kubernetes"
+                ]
+              },
+              {
+                "projectId": "proj-1030-1",
+                "name": "Payments V2",
+                "completion": 0.6,
+                "tags": [
+                  "terraform",
+                  "kubernetes",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1030-2",
+                "name": "Platform V2",
+                "completion": 0.34,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1030-3",
+                "name": "Design Systems Revamp",
+                "completion": 0.02,
+                "tags": [
+                  "python",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1031,
+            "uuid": "00000407-0000-4000-8000-000000001c31",
+            "name": "Dennis Perlman",
+            "email": "dennis.perlman@example.com",
+            "role": "designer",
+            "active": true,
+            "startDate": "2018-02-09",
+            "salary": 133000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":81649,\"geo\":[47.3989,127.6796]},\"skills\":[\"kubernetes\",\"rust\",\"typescript\"],\"yearsExperience\":3,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1031\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1031-0",
+                "name": "Design Systems Launch",
+                "completion": 0.76,
+                "tags": [
+                  "node",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1031-1",
+                "name": "Payments Cleanup",
+                "completion": 0.75,
+                "tags": [
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1031-2",
+                "name": "Growth Migration",
+                "completion": 0.04,
+                "tags": [
+                  "typescript",
+                  "terraform",
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1031-3",
+                "name": "Payments Revamp",
+                "completion": 0.38,
+                "tags": [
+                  "typescript"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1032,
+            "uuid": "00000408-0000-4000-8000-000000001c38",
+            "name": "Margaret Perlman",
+            "email": "margaret.perlman@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2021-03-28",
+            "salary": 220000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":15023,\"geo\":[-72.5856,-34.9163]},\"skills\":[\"kubernetes\",\"go\",\"rust\",\"python\",\"typescript\"],\"yearsExperience\":12,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/margaret1032\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1032-0",
+                "name": "Infrastructure Cleanup",
+                "completion": 0.2,
+                "tags": [
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1032-1",
+                "name": "Growth Cleanup",
+                "completion": 0.64,
+                "tags": [
+                  "figma",
+                  "python"
+                ]
+              },
+              {
+                "projectId": "proj-1032-2",
+                "name": "Infrastructure V2",
+                "completion": 0.28,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1032-3",
+                "name": "Growth Migration",
+                "completion": 0.11,
+                "tags": [
+                  "node"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1033,
+            "uuid": "00000409-0000-4000-8000-000000001c3f",
+            "name": "Anita Dijkstra",
+            "email": "anita.dijkstra@example.com",
+            "role": "designer",
+            "active": true,
+            "startDate": "2018-09-05",
+            "salary": 97000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":49074,\"geo\":[-10.4282,59.7174]},\"skills\":[\"python\",\"kubernetes\"],\"yearsExperience\":14,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/anita1033\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1033-0",
+                "name": "Mobile Revamp",
+                "completion": 0.13,
+                "tags": [
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1033-1",
+                "name": "Platform V2",
+                "completion": 0.72,
+                "tags": [
+                  "aws",
+                  "figma"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1034,
+            "uuid": "0000040a-0000-4000-8000-000000001c46",
+            "name": "Ada Hopper",
+            "email": "ada.hopper@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2018-04-27",
+            "salary": 200000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":65473,\"geo\":[-9.3478,-61.9003]},\"skills\":[\"rust\",\"react\",\"react\",\"python\"],\"yearsExperience\":14,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1034\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1034-0",
+                "name": "Infrastructure V2",
+                "completion": 0.59,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1034-1",
+                "name": "Infrastructure Cleanup",
+                "completion": 0.88,
+                "tags": [
+                  "aws",
+                  "figma"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-security",
+        "name": "Security",
+        "budget": "{\"currency\":\"USD\",\"annual\":3143000,\"spent\":2747000,\"quarters\":[18,5,99,21]}",
+        "headcount": 9,
+        "employees": [
+          {
+            "id": 1035,
+            "uuid": "0000040b-0000-4000-8000-000000001c4d",
+            "name": "Dennis Lovelace",
+            "email": "dennis.lovelace@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2019-06-15",
+            "salary": 64000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":46005,\"geo\":[-34.2537,-148.9765]},\"skills\":[\"aws\",\"figma\",\"graphql\",\"aws\"],\"yearsExperience\":13,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1035\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1035-0",
+                "name": "Growth Migration",
+                "completion": 0.63,
+                "tags": [
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1035-1",
+                "name": "Infrastructure Launch",
+                "completion": 0.84,
+                "tags": [
+                  "aws",
+                  "rust"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1036,
+            "uuid": "0000040c-0000-4000-8000-000000001c54",
+            "name": "Barbara Ritchie",
+            "email": "barbara.ritchie@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2015-11-04",
+            "salary": 64000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":95001,\"geo\":[-1.9293,65.8009]},\"skills\":[\"go\",\"postgres\",\"aws\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1036\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1036-0",
+                "name": "Infrastructure Migration",
+                "completion": 0.59,
+                "tags": [
+                  "figma",
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1036-1",
+                "name": "Design Systems Revamp",
+                "completion": 0.03,
+                "tags": [
+                  "node",
+                  "node",
+                  "go"
+                ]
+              },
+              {
+                "projectId": "proj-1036-2",
+                "name": "Platform Cleanup",
+                "completion": 0.82,
+                "tags": [
+                  "rust",
+                  "figma",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1036-3",
+                "name": "Platform Migration",
+                "completion": 0.77,
+                "tags": [
+                  "go",
+                  "node",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1037,
+            "uuid": "0000040d-0000-4000-8000-000000001c5b",
+            "name": "Radia Berners-Lee",
+            "email": "radia.bernerslee@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2023-04-12",
+            "salary": 93000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":45743,\"geo\":[10.3844,117.5995]},\"skills\":[\"rust\",\"python\"],\"yearsExperience\":18,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1037\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1037-0",
+                "name": "Payments V2",
+                "completion": 0.61,
+                "tags": [
+                  "terraform",
+                  "go",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1037-1",
+                "name": "Mobile Revamp",
+                "completion": 0.7,
+                "tags": [
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1037-2",
+                "name": "Infrastructure Revamp",
+                "completion": 0.49,
+                "tags": [
+                  "react",
+                  "go"
+                ]
+              },
+              {
+                "projectId": "proj-1037-3",
+                "name": "Growth Migration",
+                "completion": 0.65,
+                "tags": [
+                  "node",
+                  "aws",
+                  "rust"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1038,
+            "uuid": "0000040e-0000-4000-8000-000000001c62",
+            "name": "Grace Hamilton",
+            "email": "grace.hamilton@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2018-09-23",
+            "salary": 190000,
+            "profile": "{\"address\":{\"city\":\"Nairobi\",\"zip\":66128,\"geo\":[89.7004,-174.0391]},\"skills\":[\"terraform\",\"python\",\"react\"],\"yearsExperience\":12,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/grace1038\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1038-0",
+                "name": "Payments Revamp",
+                "completion": 0.64,
+                "tags": [
+                  "rust",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1038-1",
+                "name": "Platform Revamp",
+                "completion": 0.7,
+                "tags": [
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1038-2",
+                "name": "Growth Launch",
+                "completion": 0.93,
+                "tags": [
+                  "graphql",
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1038-3",
+                "name": "Security Launch",
+                "completion": 0.62,
+                "tags": [
+                  "postgres"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1039,
+            "uuid": "0000040f-0000-4000-8000-000000001c69",
+            "name": "Radia Turing",
+            "email": "radia.turing@example.com",
+            "role": "architect",
+            "active": false,
+            "startDate": "2023-04-10",
+            "salary": 128000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":50017,\"geo\":[-18.5041,-115.4927]},\"skills\":[\"terraform\",\"rust\"],\"yearsExperience\":5,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1039\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1039-0",
+                "name": "Mobile Launch",
+                "completion": 0.83,
+                "tags": [
+                  "graphql",
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1039-1",
+                "name": "Security V2",
+                "completion": 0.26,
+                "tags": [
+                  "postgres",
+                  "rust",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1039-2",
+                "name": "Growth Revamp",
+                "completion": 0.93,
+                "tags": [
+                  "react",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1039-3",
+                "name": "Growth Cleanup",
+                "completion": 0.63,
+                "tags": [
+                  "aws",
+                  "figma"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1040,
+            "uuid": "00000410-0000-4000-8000-000000001c70",
+            "name": "Alan Ritchie",
+            "email": "alan.ritchie@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2015-07-27",
+            "salary": 122000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":14551,\"geo\":[60.5699,-6.8586]},\"skills\":[\"go\",\"typescript\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/alan1040\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1040-0",
+                "name": "Growth Launch",
+                "completion": 0.68,
+                "tags": [
+                  "postgres",
+                  "node",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1040-1",
+                "name": "Design Systems Revamp",
+                "completion": 0.33,
+                "tags": [
+                  "postgres",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1040-2",
+                "name": "Infrastructure Migration",
+                "completion": 0.8,
+                "tags": [
+                  "go"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1041,
+            "uuid": "00000411-0000-4000-8000-000000001c77",
+            "name": "Grace Borg",
+            "email": "grace.borg@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2023-06-02",
+            "salary": 131000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":59121,\"geo\":[74.3614,80.2722]},\"skills\":[\"postgres\",\"go\",\"figma\",\"graphql\",\"postgres\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/grace1041\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1041-0",
+                "name": "Payments Launch",
+                "completion": 0.71,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1041-1",
+                "name": "Mobile Cleanup",
+                "completion": 0.15,
+                "tags": [
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1041-2",
+                "name": "Security Revamp",
+                "completion": 0.09,
+                "tags": [
+                  "typescript"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1042,
+            "uuid": "00000412-0000-4000-8000-000000001c7e",
+            "name": "Barbara Torvalds",
+            "email": "barbara.torvalds@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2019-09-14",
+            "salary": 123000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":10550,\"geo\":[11.5565,45.7246]},\"skills\":[\"kubernetes\",\"terraform\",\"typescript\",\"python\"],\"yearsExperience\":7,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1042\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1042-0",
+                "name": "Infrastructure Migration",
+                "completion": 0.19,
+                "tags": [
+                  "graphql",
+                  "rust",
+                  "go"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1043,
+            "uuid": "00000413-0000-4000-8000-000000001c85",
+            "name": "Dennis Liskov",
+            "email": "dennis.liskov@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2022-05-25",
+            "salary": 180000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":31823,\"geo\":[-48.1896,-42.936]},\"skills\":[\"node\",\"terraform\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1043\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1043-0",
+                "name": "Growth V2",
+                "completion": 0.87,
+                "tags": [
+                  "node",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1043-1",
+                "name": "Growth Revamp",
+                "completion": 0.63,
+                "tags": [
+                  "react",
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1043-2",
+                "name": "Payments Cleanup",
+                "completion": 0.41,
+                "tags": [
+                  "typescript",
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1044,
+            "uuid": "00000414-0000-4000-8000-000000001c8c",
+            "name": "Ken Torvalds",
+            "email": "ken.torvalds@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2015-08-08",
+            "salary": 128000,
+            "profile": "{\"address\":{\"city\":\"Oslo\",\"zip\":25827,\"geo\":[6.6229,42.271]},\"skills\":[\"node\",\"graphql\"],\"yearsExperience\":4,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ken1044\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1044-0",
+                "name": "Platform Revamp",
+                "completion": 0.73,
+                "tags": [
+                  "terraform",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1044-1",
+                "name": "Design Systems Revamp",
+                "completion": 0.82,
+                "tags": [
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1044-2",
+                "name": "Design Systems Launch",
+                "completion": 0.05,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1044-3",
+                "name": "Mobile Launch",
+                "completion": 0.16,
+                "tags": [
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1045,
+            "uuid": "00000415-0000-4000-8000-000000001c93",
+            "name": "Hedy Hamilton",
+            "email": "hedy.hamilton@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2015-12-17",
+            "salary": 97000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":41742,\"geo\":[-73.6964,9.3963]},\"skills\":[\"aws\",\"node\",\"graphql\",\"node\",\"go\"],\"yearsExperience\":10,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/hedy1045\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1045-0",
+                "name": "Platform V2",
+                "completion": 0.85,
+                "tags": [
+                  "figma"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1046,
+            "uuid": "00000416-0000-4000-8000-000000001c9a",
+            "name": "Radia Ritchie",
+            "email": "radia.ritchie@example.com",
+            "role": "analyst",
+            "active": true,
+            "startDate": "2018-05-21",
+            "salary": 149000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":79903,\"geo\":[67.7576,-21.5053]},\"skills\":[\"python\",\"kubernetes\"],\"yearsExperience\":16,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1046\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1046-0",
+                "name": "Platform V2",
+                "completion": 0.27,
+                "tags": [
+                  "go"
+                ]
+              },
+              {
+                "projectId": "proj-1046-1",
+                "name": "Mobile Cleanup",
+                "completion": 0.8,
+                "tags": [
+                  "kubernetes"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-mobile",
+        "name": "Mobile",
+        "budget": "{\"currency\":\"USD\",\"annual\":3771000,\"spent\":1833000,\"quarters\":[3,50,43,11]}",
+        "headcount": 8,
+        "employees": [
+          {
+            "id": 1047,
+            "uuid": "00000417-0000-4000-8000-000000001ca1",
+            "name": "Radia Dijkstra",
+            "email": "radia.dijkstra@example.com",
+            "role": "architect",
+            "active": true,
+            "startDate": "2021-12-03",
+            "salary": 174000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":61353,\"geo\":[-77.2077,-170.8194]},\"skills\":[\"typescript\",\"graphql\",\"go\",\"react\"],\"yearsExperience\":19,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1047\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1047-0",
+                "name": "Platform Launch",
+                "completion": 0.66,
+                "tags": [
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1047-1",
+                "name": "Payments Revamp",
+                "completion": 0.71,
+                "tags": [
+                  "python",
+                  "react"
+                ]
+              },
+              {
+                "projectId": "proj-1047-2",
+                "name": "Security Cleanup",
+                "completion": 0.44,
+                "tags": [
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1047-3",
+                "name": "Growth V2",
+                "completion": 0.04,
+                "tags": [
+                  "go",
+                  "aws",
+                  "node"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1048,
+            "uuid": "00000418-0000-4000-8000-000000001ca8",
+            "name": "Margaret Turing",
+            "email": "margaret.turing@example.com",
+            "role": "qa",
+            "active": false,
+            "startDate": "2023-04-23",
+            "salary": 196000,
+            "profile": "{\"address\":{\"city\":\"Oslo\",\"zip\":37719,\"geo\":[-8.9962,-112.0499]},\"skills\":[\"graphql\",\"rust\",\"terraform\",\"python\"],\"yearsExperience\":1,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/margaret1048\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1048-0",
+                "name": "Infrastructure Migration",
+                "completion": 0.41,
+                "tags": [
+                  "python",
+                  "graphql",
+                  "react"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1049,
+            "uuid": "00000419-0000-4000-8000-000000001caf",
+            "name": "Dennis van Rossum",
+            "email": "dennis.vanrossum@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2022-02-08",
+            "salary": 218000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":44670,\"geo\":[14.1778,102.1765]},\"skills\":[\"terraform\",\"typescript\",\"graphql\",\"node\",\"react\"],\"yearsExperience\":2,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1049\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1049-0",
+                "name": "Platform Launch",
+                "completion": 0.14,
+                "tags": [
+                  "rust",
+                  "go"
+                ]
+              },
+              {
+                "projectId": "proj-1049-1",
+                "name": "Security Launch",
+                "completion": 0.06,
+                "tags": [
+                  "kubernetes",
+                  "python",
+                  "rust"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1050,
+            "uuid": "0000041a-0000-4000-8000-000000001cb6",
+            "name": "Katherine Lovelace",
+            "email": "katherine.lovelace@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2021-07-02",
+            "salary": 153000,
+            "profile": "{\"address\":{\"city\":\"Seoul\",\"zip\":45083,\"geo\":[-23.2545,35.7464]},\"skills\":[\"aws\",\"go\",\"kubernetes\",\"react\"],\"yearsExperience\":8,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1050\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1050-0",
+                "name": "Design Systems V2",
+                "completion": 0.72,
+                "tags": [
+                  "node",
+                  "react",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1050-1",
+                "name": "Design Systems Migration",
+                "completion": 0.96,
+                "tags": [
+                  "rust",
+                  "react",
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1050-2",
+                "name": "Mobile V2",
+                "completion": 0.93,
+                "tags": [
+                  "terraform",
+                  "react",
+                  "postgres"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1051,
+            "uuid": "0000041b-0000-4000-8000-000000001cbd",
+            "name": "Anita Johnson",
+            "email": "anita.johnson@example.com",
+            "role": "devops",
+            "active": true,
+            "startDate": "2022-09-04",
+            "salary": 160000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":74948,\"geo\":[-6.0325,-4.4978]},\"skills\":[\"figma\",\"kubernetes\",\"aws\",\"typescript\",\"node\"],\"yearsExperience\":14,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/anita1051\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1051-0",
+                "name": "Design Systems V2",
+                "completion": 0.58,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1051-1",
+                "name": "Design Systems V2",
+                "completion": 0.8,
+                "tags": [
+                  "graphql",
+                  "rust",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1051-2",
+                "name": "Growth Cleanup",
+                "completion": 0.3,
+                "tags": [
+                  "terraform"
+                ]
+              },
+              {
+                "projectId": "proj-1051-3",
+                "name": "Growth V2",
+                "completion": 0.66,
+                "tags": [
+                  "kubernetes"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1052,
+            "uuid": "0000041c-0000-4000-8000-000000001cc4",
+            "name": "Ken Lovelace",
+            "email": "ken.lovelace@example.com",
+            "role": "engineer",
+            "active": false,
+            "startDate": "2019-08-08",
+            "salary": 128000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":92009,\"geo\":[85.8508,9.1988]},\"skills\":[\"react\",\"go\"],\"yearsExperience\":19,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ken1052\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1052-0",
+                "name": "Infrastructure Launch",
+                "completion": 0.57,
+                "tags": [
+                  "figma",
+                  "go"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-infrastructure",
+        "name": "Infrastructure",
+        "budget": "{\"currency\":\"USD\",\"annual\":1384000,\"spent\":2132000,\"quarters\":[55,64,14,53]}",
+        "headcount": 6,
+        "employees": [
+          {
+            "id": 1053,
+            "uuid": "0000041d-0000-4000-8000-000000001ccb",
+            "name": "Katherine Liskov",
+            "email": "katherine.liskov@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2018-02-27",
+            "salary": 89000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":71463,\"geo\":[39.6188,29.3938]},\"skills\":[\"kubernetes\",\"node\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/katherine1053\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1053-0",
+                "name": "Design Systems Revamp",
+                "completion": 0.51,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1053-1",
+                "name": "Security Launch",
+                "completion": 0.96,
+                "tags": [
+                  "typescript"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1054,
+            "uuid": "0000041e-0000-4000-8000-000000001cd2",
+            "name": "Dennis Turing",
+            "email": "dennis.turing@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2022-02-01",
+            "salary": 76000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":77206,\"geo\":[53.4253,134.9818]},\"skills\":[\"kubernetes\",\"node\",\"figma\"],\"yearsExperience\":19,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1054\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1054-0",
+                "name": "Payments Launch",
+                "completion": 0.55,
+                "tags": [
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1054-1",
+                "name": "Design Systems V2",
+                "completion": 0.74,
+                "tags": [
+                  "postgres",
+                  "rust",
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1055,
+            "uuid": "0000041f-0000-4000-8000-000000001cd9",
+            "name": "Radia van Rossum",
+            "email": "radia.vanrossum@example.com",
+            "role": "qa",
+            "active": true,
+            "startDate": "2021-04-11",
+            "salary": 130000,
+            "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":39280,\"geo\":[-39.593,-147.7194]},\"skills\":[\"postgres\",\"typescript\",\"node\"],\"yearsExperience\":7,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1055\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1055-0",
+                "name": "Growth Migration",
+                "completion": 0.87,
+                "tags": [
+                  "node",
+                  "kubernetes",
+                  "kubernetes"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1056,
+            "uuid": "00000420-0000-4000-8000-000000001ce0",
+            "name": "Hedy Johnson",
+            "email": "hedy.johnson@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2019-05-02",
+            "salary": 84000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":12436,\"geo\":[21.4807,-15.4794]},\"skills\":[\"rust\",\"python\",\"postgres\",\"rust\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/hedy1056\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1056-0",
+                "name": "Growth Launch",
+                "completion": 0.79,
+                "tags": [
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1056-1",
+                "name": "Design Systems V2",
+                "completion": 0.19,
+                "tags": [
+                  "python",
+                  "postgres",
+                  "aws"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1057,
+            "uuid": "00000421-0000-4000-8000-000000001ce7",
+            "name": "Grace van Rossum",
+            "email": "grace.vanrossum@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2021-06-04",
+            "salary": 72000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":61582,\"geo\":[88.5824,-131.4912]},\"skills\":[\"react\",\"terraform\",\"terraform\",\"postgres\",\"aws\"],\"yearsExperience\":9,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/grace1057\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1057-0",
+                "name": "Infrastructure Launch",
+                "completion": 0.78,
+                "tags": [
+                  "aws",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1057-1",
+                "name": "Platform Revamp",
+                "completion": 0.83,
+                "tags": [
+                  "go",
+                  "aws",
+                  "node"
+                ]
+              },
+              {
+                "projectId": "proj-1057-2",
+                "name": "Growth V2",
+                "completion": 0.72,
+                "tags": [
+                  "typescript",
+                  "python"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1058,
+            "uuid": "00000422-0000-4000-8000-000000001cee",
+            "name": "Hedy Dijkstra",
+            "email": "hedy.dijkstra@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2017-06-22",
+            "salary": 158000,
+            "profile": "{\"address\":{\"city\":\"Toronto\",\"zip\":57868,\"geo\":[29.8178,94.7861]},\"skills\":[\"python\",\"python\",\"python\",\"typescript\",\"react\"],\"yearsExperience\":12,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/hedy1058\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1058-0",
+                "name": "Platform Revamp",
+                "completion": 0.53,
+                "tags": [
+                  "kubernetes",
+                  "figma",
+                  "python"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dept-design-systems",
+        "name": "Design Systems",
+        "budget": "{\"currency\":\"USD\",\"annual\":1990000,\"spent\":171000,\"quarters\":[20,64,48,57]}",
+        "headcount": 6,
+        "employees": [
+          {
+            "id": 1059,
+            "uuid": "00000423-0000-4000-8000-000000001cf5",
+            "name": "Ada Dijkstra",
+            "email": "ada.dijkstra@example.com",
+            "role": "analyst",
+            "active": false,
+            "startDate": "2022-09-15",
+            "salary": 158000,
+            "profile": "{\"address\":{\"city\":\"Cairo\",\"zip\":85287,\"geo\":[-19.7025,50.2357]},\"skills\":[\"go\",\"kubernetes\",\"typescript\"],\"yearsExperience\":8,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1059\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1059-0",
+                "name": "Growth V2",
+                "completion": 0.98,
+                "tags": [
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1059-1",
+                "name": "Platform Migration",
+                "completion": 0.4,
+                "tags": [
+                  "kubernetes",
+                  "go",
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1059-2",
+                "name": "Mobile Cleanup",
+                "completion": 0.61,
+                "tags": [
+                  "aws"
+                ]
+              },
+              {
+                "projectId": "proj-1059-3",
+                "name": "Design Systems Migration",
+                "completion": 0.6,
+                "tags": [
+                  "graphql",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1060,
+            "uuid": "00000424-0000-4000-8000-000000001cfc",
+            "name": "Ken Hopper",
+            "email": "ken.hopper@example.com",
+            "role": "architect",
+            "active": false,
+            "startDate": "2024-02-17",
+            "salary": 133000,
+            "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":48696,\"geo\":[-21.9489,-77.8716]},\"skills\":[\"react\",\"rust\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ken1060\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1060-0",
+                "name": "Security Revamp",
+                "completion": 0.32,
+                "tags": [
+                  "graphql",
+                  "node",
+                  "figma"
+                ]
+              },
+              {
+                "projectId": "proj-1060-1",
+                "name": "Data Launch",
+                "completion": 0.23,
+                "tags": [
+                  "terraform",
+                  "typescript"
+                ]
+              },
+              {
+                "projectId": "proj-1060-2",
+                "name": "Mobile Cleanup",
+                "completion": 0.83,
+                "tags": [
+                  "node",
+                  "rust",
+                  "terraform"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1061,
+            "uuid": "00000425-0000-4000-8000-000000001d03",
+            "name": "Guido Lovelace",
+            "email": "guido.lovelace@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2020-11-25",
+            "salary": 141000,
+            "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":47822,\"geo\":[17.47,-7.2781]},\"skills\":[\"graphql\",\"typescript\",\"postgres\"],\"yearsExperience\":3,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/guido1061\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1061-0",
+                "name": "Mobile V2",
+                "completion": 0.12,
+                "tags": [
+                  "terraform"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1062,
+            "uuid": "00000426-0000-4000-8000-000000001d0a",
+            "name": "Radia Liskov",
+            "email": "radia.liskov@example.com",
+            "role": "manager",
+            "active": true,
+            "startDate": "2016-10-20",
+            "salary": 163000,
+            "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":83424,\"geo\":[-19.9958,-129.2417]},\"skills\":[\"terraform\",\"rust\",\"python\",\"react\",\"postgres\"],\"yearsExperience\":3,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1062\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1062-0",
+                "name": "Infrastructure Migration",
+                "completion": 0.22,
+                "tags": [
+                  "figma",
+                  "react",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1062-1",
+                "name": "Design Systems Launch",
+                "completion": 0.19,
+                "tags": [
+                  "go",
+                  "graphql"
+                ]
+              },
+              {
+                "projectId": "proj-1062-2",
+                "name": "Payments Launch",
+                "completion": 0.46,
+                "tags": [
+                  "terraform",
+                  "postgres"
+                ]
+              },
+              {
+                "projectId": "proj-1062-3",
+                "name": "Mobile Migration",
+                "completion": 0.53,
+                "tags": [
+                  "terraform"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1063,
+            "uuid": "00000427-0000-4000-8000-000000001d11",
+            "name": "Ada Perlman",
+            "email": "ada.perlman@example.com",
+            "role": "engineer",
+            "active": true,
+            "startDate": "2017-01-03",
+            "salary": 187000,
+            "profile": "{\"address\":{\"city\":\"Austin\",\"zip\":89267,\"geo\":[-55.0623,-21.0588]},\"skills\":[\"node\",\"kubernetes\"],\"yearsExperience\":6,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/ada1063\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1063-0",
+                "name": "Platform Cleanup",
+                "completion": 0.64,
+                "tags": [
+                  "react",
+                  "node",
+                  "rust"
+                ]
+              },
+              {
+                "projectId": "proj-1063-1",
+                "name": "Data Revamp",
+                "completion": 0.64,
+                "tags": [
+                  "node",
+                  "aws",
+                  "graphql"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1064,
+            "uuid": "00000428-0000-4000-8000-000000001d18",
+            "name": "Radia Berners-Lee",
+            "email": "radia.bernerslee@example.com",
+            "role": "designer",
+            "active": true,
+            "startDate": "2020-10-09",
+            "salary": 181000,
+            "profile": "{\"address\":{\"city\":\"Seoul\",\"zip\":35059,\"geo\":[85.9469,71.4811]},\"skills\":[\"kubernetes\",\"aws\",\"rust\"],\"yearsExperience\":13,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/radia1064\",\"linkedin\":null}}",
+            "projects": [
+              {
+                "projectId": "proj-1064-0",
+                "name": "Security V2",
+                "completion": 0.75,
+                "tags": [
+                  "go"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "board": [
+      {
+        "id": 1065,
+        "uuid": "00000429-0000-4000-8000-000000001d1f",
+        "name": "Barbara Turing",
+        "email": "barbara.turing@example.com",
+        "role": "manager",
+        "active": true,
+        "startDate": "2016-10-27",
+        "salary": 126000,
+        "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":67329,\"geo\":[87.6432,21.556]},\"skills\":[\"react\",\"typescript\",\"kubernetes\",\"typescript\"],\"yearsExperience\":18,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1065\",\"linkedin\":null}}",
+        "projects": [
+          {
+            "projectId": "proj-1065-0",
+            "name": "Infrastructure Launch",
+            "completion": 0.6,
+            "tags": [
+              "kubernetes",
+              "typescript"
+            ]
+          },
+          {
+            "projectId": "proj-1065-1",
+            "name": "Design Systems Launch",
+            "completion": 0.97,
+            "tags": [
+              "go",
+              "python",
+              "terraform"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1066,
+        "uuid": "0000042a-0000-4000-8000-000000001d26",
+        "name": "Dennis Johnson",
+        "email": "dennis.johnson@example.com",
+        "role": "engineer",
+        "active": true,
+        "startDate": "2015-02-08",
+        "salary": 101000,
+        "profile": "{\"address\":{\"city\":\"Lisbon\",\"zip\":77128,\"geo\":[23.1266,-68.2094]},\"skills\":[\"node\",\"typescript\"],\"yearsExperience\":1,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1066\",\"linkedin\":null}}",
+        "projects": [
+          {
+            "projectId": "proj-1066-0",
+            "name": "Payments Revamp",
+            "completion": 0.37,
+            "tags": [
+              "react",
+              "typescript"
+            ]
+          },
+          {
+            "projectId": "proj-1066-1",
+            "name": "Data Launch",
+            "completion": 0.38,
+            "tags": [
+              "graphql",
+              "python",
+              "react"
+            ]
+          },
+          {
+            "projectId": "proj-1066-2",
+            "name": "Platform Revamp",
+            "completion": 0.86,
+            "tags": [
+              "figma",
+              "kubernetes"
+            ]
+          },
+          {
+            "projectId": "proj-1066-3",
+            "name": "Security V2",
+            "completion": 0.61,
+            "tags": [
+              "typescript",
+              "aws"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1067,
+        "uuid": "0000042b-0000-4000-8000-000000001d2d",
+        "name": "Dennis Ritchie",
+        "email": "dennis.ritchie@example.com",
+        "role": "architect",
+        "active": false,
+        "startDate": "2021-01-14",
+        "salary": 214000,
+        "profile": "{\"address\":{\"city\":\"Bogotá\",\"zip\":44527,\"geo\":[34.3751,62.7278]},\"skills\":[\"aws\",\"kubernetes\",\"python\",\"postgres\"],\"yearsExperience\":7,\"preferences\":\"{\\\"theme\\\":\\\"system\\\",\\\"notifications\\\":{\\\"email\\\":true,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/dennis1067\",\"linkedin\":null}}",
+        "projects": [
+          {
+            "projectId": "proj-1067-0",
+            "name": "Mobile Launch",
+            "completion": 0.35,
+            "tags": [
+              "node",
+              "node"
+            ]
+          },
+          {
+            "projectId": "proj-1067-1",
+            "name": "Platform Cleanup",
+            "completion": 0.48,
+            "tags": [
+              "figma"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1068,
+        "uuid": "0000042c-0000-4000-8000-000000001d34",
+        "name": "Barbara Hopper",
+        "email": "barbara.hopper@example.com",
+        "role": "designer",
+        "active": true,
+        "startDate": "2018-08-24",
+        "salary": 131000,
+        "profile": "{\"address\":{\"city\":\"Tokyo\",\"zip\":54383,\"geo\":[29.8106,-104.7153]},\"skills\":[\"rust\",\"kubernetes\"],\"yearsExperience\":13,\"preferences\":\"{\\\"theme\\\":\\\"dark\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":false,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/barbara1068\",\"linkedin\":null}}",
+        "projects": [
+          {
+            "projectId": "proj-1068-0",
+            "name": "Payments Revamp",
+            "completion": 0.02,
+            "tags": [
+              "go"
+            ]
+          },
+          {
+            "projectId": "proj-1068-1",
+            "name": "Security V2",
+            "completion": 0.44,
+            "tags": [
+              "aws"
+            ]
+          },
+          {
+            "projectId": "proj-1068-2",
+            "name": "Mobile Revamp",
+            "completion": 0.43,
+            "tags": [
+              "kubernetes",
+              "rust",
+              "aws"
+            ]
+          },
+          {
+            "projectId": "proj-1068-3",
+            "name": "Security V2",
+            "completion": 0.34,
+            "tags": [
+              "terraform",
+              "node"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1069,
+        "uuid": "0000042d-0000-4000-8000-000000001d3b",
+        "name": "Tim Hopper",
+        "email": "tim.hopper@example.com",
+        "role": "manager",
+        "active": false,
+        "startDate": "2022-09-23",
+        "salary": 214000,
+        "profile": "{\"address\":{\"city\":\"Berlin\",\"zip\":20549,\"geo\":[-81.1676,42.841]},\"skills\":[\"react\",\"aws\"],\"yearsExperience\":5,\"preferences\":\"{\\\"theme\\\":\\\"light\\\",\\\"notifications\\\":{\\\"email\\\":false,\\\"push\\\":true,\\\"sms\\\":false},\\\"shortcuts\\\":\\\"{\\\\\\\"save\\\\\\\":\\\\\\\"cmd+s\\\\\\\",\\\\\\\"find\\\\\\\":\\\\\\\"cmd+f\\\\\\\",\\\\\\\"palette\\\\\\\":\\\\\\\"cmd+k\\\\\\\"}\\\"}\",\"social\":{\"github\":\"https://github.com/tim1069\",\"linkedin\":null}}",
+        "projects": [
+          {
+            "projectId": "proj-1069-0",
+            "name": "Data Launch",
+            "completion": 0.36,
+            "tags": [
+              "go"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "auditLog": [
+    {
+      "seq": 1,
+      "timestamp": "2026-06-27T13:38:00Z",
+      "actor": "user-1043",
+      "action": "export",
+      "detail": "{\"ip\":\"7.69.174.18\",\"ok\":true,\"ms\":12}"
+    },
+    {
+      "seq": 2,
+      "timestamp": "2026-06-03T08:06:00Z",
+      "actor": "user-1022",
+      "action": "delete",
+      "detail": "{\"ip\":\"62.37.82.238\",\"ok\":true,\"ms\":530}"
+    },
+    {
+      "seq": 3,
+      "timestamp": "2026-06-06T14:15:00Z",
+      "actor": "user-1001",
+      "action": "login",
+      "detail": "{\"ip\":\"223.149.208.163\",\"ok\":true,\"ms\":168}"
+    },
+    {
+      "seq": 4,
+      "timestamp": "2026-06-21T22:43:00Z",
+      "actor": "user-1057",
+      "action": "login",
+      "detail": "{\"ip\":\"99.227.25.55\",\"ok\":true,\"ms\":266}"
+    },
+    {
+      "seq": 5,
+      "timestamp": "2026-06-28T09:47:00Z",
+      "actor": "user-1050",
+      "action": "export",
+      "detail": "{\"ip\":\"4.52.189.125\",\"ok\":true,\"ms\":31}"
+    },
+    {
+      "seq": 6,
+      "timestamp": "2026-06-26T01:18:00Z",
+      "actor": "user-1018",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"25.186.234.194\",\"ok\":true,\"ms\":853}"
+    },
+    {
+      "seq": 7,
+      "timestamp": "2026-06-09T05:31:00Z",
+      "actor": "user-1038",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"246.16.252.24\",\"ok\":false,\"ms\":519}"
+    },
+    {
+      "seq": 8,
+      "timestamp": "2026-06-16T18:00:00Z",
+      "actor": "user-1007",
+      "action": "update",
+      "detail": "{\"ip\":\"171.84.151.36\",\"ok\":true,\"ms\":423}"
+    },
+    {
+      "seq": 9,
+      "timestamp": "2026-06-21T19:59:00Z",
+      "actor": "user-1036",
+      "action": "export",
+      "detail": "{\"ip\":\"198.206.178.46\",\"ok\":true,\"ms\":457}"
+    },
+    {
+      "seq": 10,
+      "timestamp": "2026-06-24T22:30:00Z",
+      "actor": "user-1049",
+      "action": "create",
+      "detail": "{\"ip\":\"94.173.7.15\",\"ok\":true,\"ms\":158}"
+    },
+    {
+      "seq": 11,
+      "timestamp": "2026-06-14T20:36:00Z",
+      "actor": "user-1040",
+      "action": "delete",
+      "detail": "{\"ip\":\"83.12.123.244\",\"ok\":true,\"ms\":339}"
+    },
+    {
+      "seq": 12,
+      "timestamp": "2026-06-14T00:31:00Z",
+      "actor": "user-1030",
+      "action": "export",
+      "detail": "{\"ip\":\"80.128.163.113\",\"ok\":true,\"ms\":412}"
+    },
+    {
+      "seq": 13,
+      "timestamp": "2026-06-03T07:54:00Z",
+      "actor": "user-1011",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"103.72.60.44\",\"ok\":true,\"ms\":819}"
+    },
+    {
+      "seq": 14,
+      "timestamp": "2026-06-04T03:36:00Z",
+      "actor": "user-1007",
+      "action": "update",
+      "detail": "{\"ip\":\"107.177.38.4\",\"ok\":true,\"ms\":92}"
+    },
+    {
+      "seq": 15,
+      "timestamp": "2026-06-03T11:58:00Z",
+      "actor": "user-1064",
+      "action": "login",
+      "detail": "{\"ip\":\"34.121.198.16\",\"ok\":true,\"ms\":579}"
+    },
+    {
+      "seq": 16,
+      "timestamp": "2026-06-03T22:17:00Z",
+      "actor": "user-1055",
+      "action": "create",
+      "detail": "{\"ip\":\"213.162.39.253\",\"ok\":true,\"ms\":666}"
+    },
+    {
+      "seq": 17,
+      "timestamp": "2026-06-24T01:21:00Z",
+      "actor": "user-1037",
+      "action": "export",
+      "detail": "{\"ip\":\"237.2.80.220\",\"ok\":false,\"ms\":260}"
+    },
+    {
+      "seq": 18,
+      "timestamp": "2026-06-20T05:12:00Z",
+      "actor": "user-1039",
+      "action": "create",
+      "detail": "{\"ip\":\"183.3.53.18\",\"ok\":true,\"ms\":652}"
+    },
+    {
+      "seq": 19,
+      "timestamp": "2026-06-05T14:41:00Z",
+      "actor": "user-1051",
+      "action": "delete",
+      "detail": "{\"ip\":\"161.126.6.198\",\"ok\":true,\"ms\":338}"
+    },
+    {
+      "seq": 20,
+      "timestamp": "2026-06-15T05:16:00Z",
+      "actor": "user-1011",
+      "action": "login",
+      "detail": "{\"ip\":\"228.64.211.178\",\"ok\":true,\"ms\":616}"
+    },
+    {
+      "seq": 21,
+      "timestamp": "2026-06-04T05:16:00Z",
+      "actor": "user-1021",
+      "action": "login",
+      "detail": "{\"ip\":\"54.150.62.203\",\"ok\":true,\"ms\":422}"
+    },
+    {
+      "seq": 22,
+      "timestamp": "2026-06-24T06:50:00Z",
+      "actor": "user-1041",
+      "action": "create",
+      "detail": "{\"ip\":\"229.36.152.214\",\"ok\":true,\"ms\":210}"
+    },
+    {
+      "seq": 23,
+      "timestamp": "2026-06-10T04:29:00Z",
+      "actor": "user-1051",
+      "action": "create",
+      "detail": "{\"ip\":\"245.25.83.227\",\"ok\":true,\"ms\":560}"
+    },
+    {
+      "seq": 24,
+      "timestamp": "2026-06-01T11:36:00Z",
+      "actor": "user-1063",
+      "action": "delete",
+      "detail": "{\"ip\":\"146.182.62.94\",\"ok\":false,\"ms\":135}"
+    },
+    {
+      "seq": 25,
+      "timestamp": "2026-06-22T00:32:00Z",
+      "actor": "user-1050",
+      "action": "delete",
+      "detail": "{\"ip\":\"195.154.170.205\",\"ok\":true,\"ms\":304}"
+    },
+    {
+      "seq": 26,
+      "timestamp": "2026-06-11T16:30:00Z",
+      "actor": "user-1027",
+      "action": "delete",
+      "detail": "{\"ip\":\"244.199.5.40\",\"ok\":true,\"ms\":180}"
+    },
+    {
+      "seq": 27,
+      "timestamp": "2026-06-08T01:32:00Z",
+      "actor": "user-1046",
+      "action": "delete",
+      "detail": "{\"ip\":\"64.181.93.107\",\"ok\":true,\"ms\":672}"
+    },
+    {
+      "seq": 28,
+      "timestamp": "2026-06-26T04:18:00Z",
+      "actor": "user-1054",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"222.241.197.218\",\"ok\":true,\"ms\":840}"
+    },
+    {
+      "seq": 29,
+      "timestamp": "2026-06-13T00:46:00Z",
+      "actor": "user-1028",
+      "action": "login",
+      "detail": "{\"ip\":\"14.226.224.28\",\"ok\":true,\"ms\":892}"
+    },
+    {
+      "seq": 30,
+      "timestamp": "2026-06-14T01:33:00Z",
+      "actor": "user-1050",
+      "action": "login",
+      "detail": "{\"ip\":\"175.175.128.130\",\"ok\":true,\"ms\":209}"
+    },
+    {
+      "seq": 31,
+      "timestamp": "2026-06-09T15:36:00Z",
+      "actor": "user-1012",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"208.195.240.228\",\"ok\":true,\"ms\":511}"
+    },
+    {
+      "seq": 32,
+      "timestamp": "2026-06-13T06:38:00Z",
+      "actor": "user-1026",
+      "action": "export",
+      "detail": "{\"ip\":\"55.103.91.100\",\"ok\":true,\"ms\":311}"
+    },
+    {
+      "seq": 33,
+      "timestamp": "2026-06-28T11:06:00Z",
+      "actor": "user-1043",
+      "action": "update",
+      "detail": "{\"ip\":\"240.178.45.22\",\"ok\":true,\"ms\":364}"
+    },
+    {
+      "seq": 34,
+      "timestamp": "2026-06-13T19:44:00Z",
+      "actor": "user-1033",
+      "action": "update",
+      "detail": "{\"ip\":\"186.81.89.128\",\"ok\":true,\"ms\":872}"
+    },
+    {
+      "seq": 35,
+      "timestamp": "2026-06-02T00:18:00Z",
+      "actor": "user-1051",
+      "action": "create",
+      "detail": "{\"ip\":\"108.231.121.86\",\"ok\":true,\"ms\":738}"
+    },
+    {
+      "seq": 36,
+      "timestamp": "2026-06-29T00:56:00Z",
+      "actor": "user-1055",
+      "action": "update",
+      "detail": "{\"ip\":\"22.181.20.134\",\"ok\":false,\"ms\":221}"
+    },
+    {
+      "seq": 37,
+      "timestamp": "2026-06-13T13:24:00Z",
+      "actor": "user-1047",
+      "action": "delete",
+      "detail": "{\"ip\":\"6.101.188.27\",\"ok\":true,\"ms\":63}"
+    },
+    {
+      "seq": 38,
+      "timestamp": "2026-06-24T20:10:00Z",
+      "actor": "user-1026",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"215.47.96.157\",\"ok\":true,\"ms\":13}"
+    },
+    {
+      "seq": 39,
+      "timestamp": "2026-06-06T23:34:00Z",
+      "actor": "user-1014",
+      "action": "update",
+      "detail": "{\"ip\":\"119.220.227.25\",\"ok\":true,\"ms\":510}"
+    },
+    {
+      "seq": 40,
+      "timestamp": "2026-06-21T15:05:00Z",
+      "actor": "user-1067",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"35.62.0.67\",\"ok\":true,\"ms\":373}"
+    },
+    {
+      "seq": 41,
+      "timestamp": "2026-06-05T05:44:00Z",
+      "actor": "user-1001",
+      "action": "export",
+      "detail": "{\"ip\":\"63.96.22.97\",\"ok\":true,\"ms\":638}"
+    },
+    {
+      "seq": 42,
+      "timestamp": "2026-06-27T07:33:00Z",
+      "actor": "user-1006",
+      "action": "create",
+      "detail": "{\"ip\":\"218.147.227.219\",\"ok\":true,\"ms\":123}"
+    },
+    {
+      "seq": 43,
+      "timestamp": "2026-06-11T17:44:00Z",
+      "actor": "user-1009",
+      "action": "update",
+      "detail": "{\"ip\":\"104.215.240.157\",\"ok\":true,\"ms\":536}"
+    },
+    {
+      "seq": 44,
+      "timestamp": "2026-06-09T13:00:00Z",
+      "actor": "user-1017",
+      "action": "export",
+      "detail": "{\"ip\":\"70.132.24.121\",\"ok\":true,\"ms\":861}"
+    },
+    {
+      "seq": 45,
+      "timestamp": "2026-06-16T08:02:00Z",
+      "actor": "user-1041",
+      "action": "update",
+      "detail": "{\"ip\":\"128.187.53.242\",\"ok\":true,\"ms\":401}"
+    },
+    {
+      "seq": 46,
+      "timestamp": "2026-06-10T20:11:00Z",
+      "actor": "user-1043",
+      "action": "create",
+      "detail": "{\"ip\":\"77.44.222.68\",\"ok\":false,\"ms\":517}"
+    },
+    {
+      "seq": 47,
+      "timestamp": "2026-06-29T20:15:00Z",
+      "actor": "user-1047",
+      "action": "export",
+      "detail": "{\"ip\":\"8.254.146.92\",\"ok\":true,\"ms\":391}"
+    },
+    {
+      "seq": 48,
+      "timestamp": "2026-06-25T05:20:00Z",
+      "actor": "user-1023",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"22.41.186.245\",\"ok\":true,\"ms\":534}"
+    },
+    {
+      "seq": 49,
+      "timestamp": "2026-06-07T23:20:00Z",
+      "actor": "user-1017",
+      "action": "login",
+      "detail": "{\"ip\":\"164.64.103.149\",\"ok\":true,\"ms\":524}"
+    },
+    {
+      "seq": 50,
+      "timestamp": "2026-06-01T20:14:00Z",
+      "actor": "user-1015",
+      "action": "login",
+      "detail": "{\"ip\":\"120.180.127.199\",\"ok\":true,\"ms\":733}"
+    },
+    {
+      "seq": 51,
+      "timestamp": "2026-06-04T03:25:00Z",
+      "actor": "user-1060",
+      "action": "delete",
+      "detail": "{\"ip\":\"40.190.63.186\",\"ok\":true,\"ms\":477}"
+    },
+    {
+      "seq": 52,
+      "timestamp": "2026-06-23T08:42:00Z",
+      "actor": "user-1021",
+      "action": "create",
+      "detail": "{\"ip\":\"66.121.242.199\",\"ok\":true,\"ms\":103}"
+    },
+    {
+      "seq": 53,
+      "timestamp": "2026-06-15T23:56:00Z",
+      "actor": "user-1004",
+      "action": "delete",
+      "detail": "{\"ip\":\"73.54.19.249\",\"ok\":true,\"ms\":316}"
+    },
+    {
+      "seq": 54,
+      "timestamp": "2026-06-29T03:09:00Z",
+      "actor": "user-1065",
+      "action": "create",
+      "detail": "{\"ip\":\"211.245.237.249\",\"ok\":true,\"ms\":179}"
+    },
+    {
+      "seq": 55,
+      "timestamp": "2026-06-12T23:37:00Z",
+      "actor": "user-1025",
+      "action": "delete",
+      "detail": "{\"ip\":\"34.168.123.45\",\"ok\":true,\"ms\":538}"
+    },
+    {
+      "seq": 56,
+      "timestamp": "2026-06-28T22:33:00Z",
+      "actor": "user-1026",
+      "action": "update",
+      "detail": "{\"ip\":\"134.135.78.170\",\"ok\":true,\"ms\":285}"
+    },
+    {
+      "seq": 57,
+      "timestamp": "2026-06-20T04:09:00Z",
+      "actor": "user-1015",
+      "action": "export",
+      "detail": "{\"ip\":\"144.11.144.34\",\"ok\":true,\"ms\":182}"
+    },
+    {
+      "seq": 58,
+      "timestamp": "2026-06-10T08:24:00Z",
+      "actor": "user-1044",
+      "action": "create",
+      "detail": "{\"ip\":\"46.37.89.74\",\"ok\":true,\"ms\":129}"
+    },
+    {
+      "seq": 59,
+      "timestamp": "2026-06-01T14:18:00Z",
+      "actor": "user-1043",
+      "action": "delete",
+      "detail": "{\"ip\":\"207.66.245.31\",\"ok\":true,\"ms\":642}"
+    },
+    {
+      "seq": 60,
+      "timestamp": "2026-06-03T19:23:00Z",
+      "actor": "user-1006",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"200.200.136.165\",\"ok\":true,\"ms\":427}"
+    },
+    {
+      "seq": 61,
+      "timestamp": "2026-06-15T13:11:00Z",
+      "actor": "user-1060",
+      "action": "create",
+      "detail": "{\"ip\":\"183.20.32.63\",\"ok\":true,\"ms\":468}"
+    },
+    {
+      "seq": 62,
+      "timestamp": "2026-06-21T23:09:00Z",
+      "actor": "user-1045",
+      "action": "export",
+      "detail": "{\"ip\":\"203.165.128.97\",\"ok\":true,\"ms\":38}"
+    },
+    {
+      "seq": 63,
+      "timestamp": "2026-06-05T11:54:00Z",
+      "actor": "user-1042",
+      "action": "login",
+      "detail": "{\"ip\":\"219.49.109.42\",\"ok\":true,\"ms\":727}"
+    },
+    {
+      "seq": 64,
+      "timestamp": "2026-06-27T05:40:00Z",
+      "actor": "user-1042",
+      "action": "delete",
+      "detail": "{\"ip\":\"102.110.231.155\",\"ok\":true,\"ms\":99}"
+    },
+    {
+      "seq": 65,
+      "timestamp": "2026-06-11T22:35:00Z",
+      "actor": "user-1059",
+      "action": "delete",
+      "detail": "{\"ip\":\"111.174.184.136\",\"ok\":true,\"ms\":317}"
+    },
+    {
+      "seq": 66,
+      "timestamp": "2026-06-19T15:28:00Z",
+      "actor": "user-1057",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"81.123.226.115\",\"ok\":false,\"ms\":704}"
+    },
+    {
+      "seq": 67,
+      "timestamp": "2026-06-20T14:04:00Z",
+      "actor": "user-1034",
+      "action": "delete",
+      "detail": "{\"ip\":\"131.239.134.183\",\"ok\":true,\"ms\":117}"
+    },
+    {
+      "seq": 68,
+      "timestamp": "2026-06-16T20:16:00Z",
+      "actor": "user-1064",
+      "action": "update",
+      "detail": "{\"ip\":\"173.190.67.123\",\"ok\":true,\"ms\":549}"
+    },
+    {
+      "seq": 69,
+      "timestamp": "2026-06-05T12:50:00Z",
+      "actor": "user-1021",
+      "action": "login",
+      "detail": "{\"ip\":\"144.31.10.78\",\"ok\":true,\"ms\":325}"
+    },
+    {
+      "seq": 70,
+      "timestamp": "2026-06-16T23:54:00Z",
+      "actor": "user-1015",
+      "action": "update",
+      "detail": "{\"ip\":\"225.113.159.28\",\"ok\":true,\"ms\":760}"
+    },
+    {
+      "seq": 71,
+      "timestamp": "2026-06-28T19:41:00Z",
+      "actor": "user-1025",
+      "action": "login",
+      "detail": "{\"ip\":\"197.40.244.217\",\"ok\":false,\"ms\":881}"
+    },
+    {
+      "seq": 72,
+      "timestamp": "2026-06-27T04:36:00Z",
+      "actor": "user-1016",
+      "action": "login",
+      "detail": "{\"ip\":\"25.182.220.180\",\"ok\":true,\"ms\":517}"
+    },
+    {
+      "seq": 73,
+      "timestamp": "2026-06-22T13:39:00Z",
+      "actor": "user-1046",
+      "action": "login",
+      "detail": "{\"ip\":\"129.196.19.132\",\"ok\":true,\"ms\":228}"
+    },
+    {
+      "seq": 74,
+      "timestamp": "2026-06-29T08:12:00Z",
+      "actor": "user-1061",
+      "action": "export",
+      "detail": "{\"ip\":\"126.96.24.152\",\"ok\":true,\"ms\":260}"
+    },
+    {
+      "seq": 75,
+      "timestamp": "2026-06-24T06:46:00Z",
+      "actor": "user-1024",
+      "action": "export",
+      "detail": "{\"ip\":\"25.94.227.114\",\"ok\":true,\"ms\":327}"
+    },
+    {
+      "seq": 76,
+      "timestamp": "2026-06-16T16:24:00Z",
+      "actor": "user-1039",
+      "action": "delete",
+      "detail": "{\"ip\":\"198.106.1.129\",\"ok\":true,\"ms\":236}"
+    },
+    {
+      "seq": 77,
+      "timestamp": "2026-06-07T02:39:00Z",
+      "actor": "user-1066",
+      "action": "update",
+      "detail": "{\"ip\":\"90.198.48.249\",\"ok\":true,\"ms\":802}"
+    },
+    {
+      "seq": 78,
+      "timestamp": "2026-06-13T13:56:00Z",
+      "actor": "user-1058",
+      "action": "export",
+      "detail": "{\"ip\":\"125.133.98.128\",\"ok\":true,\"ms\":557}"
+    },
+    {
+      "seq": 79,
+      "timestamp": "2026-06-29T08:38:00Z",
+      "actor": "user-1028",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"11.89.112.16\",\"ok\":true,\"ms\":173}"
+    },
+    {
+      "seq": 80,
+      "timestamp": "2026-06-17T20:26:00Z",
+      "actor": "user-1007",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"97.122.250.142\",\"ok\":true,\"ms\":454}"
+    },
+    {
+      "seq": 81,
+      "timestamp": "2026-06-16T06:17:00Z",
+      "actor": "user-1057",
+      "action": "login",
+      "detail": "{\"ip\":\"187.250.162.241\",\"ok\":true,\"ms\":565}"
+    },
+    {
+      "seq": 82,
+      "timestamp": "2026-06-25T11:45:00Z",
+      "actor": "user-1056",
+      "action": "export",
+      "detail": "{\"ip\":\"254.164.164.185\",\"ok\":true,\"ms\":375}"
+    },
+    {
+      "seq": 83,
+      "timestamp": "2026-06-22T23:25:00Z",
+      "actor": "user-1008",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"43.235.218.55\",\"ok\":true,\"ms\":601}"
+    },
+    {
+      "seq": 84,
+      "timestamp": "2026-06-18T16:33:00Z",
+      "actor": "user-1014",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"128.132.203.133\",\"ok\":true,\"ms\":43}"
+    },
+    {
+      "seq": 85,
+      "timestamp": "2026-06-24T16:31:00Z",
+      "actor": "user-1047",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"143.92.238.234\",\"ok\":false,\"ms\":45}"
+    },
+    {
+      "seq": 86,
+      "timestamp": "2026-06-21T14:29:00Z",
+      "actor": "user-1008",
+      "action": "login",
+      "detail": "{\"ip\":\"56.181.248.149\",\"ok\":true,\"ms\":828}"
+    },
+    {
+      "seq": 87,
+      "timestamp": "2026-06-13T13:28:00Z",
+      "actor": "user-1030",
+      "action": "export",
+      "detail": "{\"ip\":\"98.173.114.59\",\"ok\":true,\"ms\":340}"
+    },
+    {
+      "seq": 88,
+      "timestamp": "2026-06-13T20:51:00Z",
+      "actor": "user-1000",
+      "action": "update",
+      "detail": "{\"ip\":\"17.234.117.105\",\"ok\":true,\"ms\":888}"
+    },
+    {
+      "seq": 89,
+      "timestamp": "2026-06-09T23:06:00Z",
+      "actor": "user-1053",
+      "action": "delete",
+      "detail": "{\"ip\":\"197.166.86.40\",\"ok\":true,\"ms\":660}"
+    },
+    {
+      "seq": 90,
+      "timestamp": "2026-06-02T02:23:00Z",
+      "actor": "user-1046",
+      "action": "delete",
+      "detail": "{\"ip\":\"31.74.251.142\",\"ok\":true,\"ms\":402}"
+    },
+    {
+      "seq": 91,
+      "timestamp": "2026-06-25T13:26:00Z",
+      "actor": "user-1049",
+      "action": "delete",
+      "detail": "{\"ip\":\"135.222.37.204\",\"ok\":true,\"ms\":804}"
+    },
+    {
+      "seq": 92,
+      "timestamp": "2026-06-03T17:33:00Z",
+      "actor": "user-1058",
+      "action": "delete",
+      "detail": "{\"ip\":\"11.87.175.248\",\"ok\":true,\"ms\":783}"
+    },
+    {
+      "seq": 93,
+      "timestamp": "2026-06-21T13:57:00Z",
+      "actor": "user-1053",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"51.76.183.109\",\"ok\":true,\"ms\":336}"
+    },
+    {
+      "seq": 94,
+      "timestamp": "2026-06-18T19:04:00Z",
+      "actor": "user-1048",
+      "action": "create",
+      "detail": "{\"ip\":\"84.31.89.109\",\"ok\":true,\"ms\":499}"
+    },
+    {
+      "seq": 95,
+      "timestamp": "2026-06-16T01:30:00Z",
+      "actor": "user-1064",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"77.223.152.142\",\"ok\":true,\"ms\":402}"
+    },
+    {
+      "seq": 96,
+      "timestamp": "2026-06-19T04:25:00Z",
+      "actor": "user-1046",
+      "action": "update",
+      "detail": "{\"ip\":\"215.166.117.84\",\"ok\":true,\"ms\":836}"
+    },
+    {
+      "seq": 97,
+      "timestamp": "2026-06-28T05:08:00Z",
+      "actor": "user-1033",
+      "action": "create",
+      "detail": "{\"ip\":\"98.27.70.39\",\"ok\":true,\"ms\":249}"
+    },
+    {
+      "seq": 98,
+      "timestamp": "2026-06-10T13:10:00Z",
+      "actor": "user-1026",
+      "action": "login",
+      "detail": "{\"ip\":\"168.165.92.60\",\"ok\":true,\"ms\":309}"
+    },
+    {
+      "seq": 99,
+      "timestamp": "2026-06-29T20:19:00Z",
+      "actor": "user-1045",
+      "action": "export",
+      "detail": "{\"ip\":\"21.253.174.237\",\"ok\":true,\"ms\":581}"
+    },
+    {
+      "seq": 100,
+      "timestamp": "2026-06-25T18:22:00Z",
+      "actor": "user-1043",
+      "action": "create",
+      "detail": "{\"ip\":\"248.158.255.158\",\"ok\":true,\"ms\":746}"
+    },
+    {
+      "seq": 101,
+      "timestamp": "2026-06-09T08:48:00Z",
+      "actor": "user-1029",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"213.72.90.63\",\"ok\":true,\"ms\":786}"
+    },
+    {
+      "seq": 102,
+      "timestamp": "2026-06-04T05:00:00Z",
+      "actor": "user-1028",
+      "action": "export",
+      "detail": "{\"ip\":\"33.122.176.72\",\"ok\":true,\"ms\":431}"
+    },
+    {
+      "seq": 103,
+      "timestamp": "2026-06-01T19:07:00Z",
+      "actor": "user-1069",
+      "action": "create",
+      "detail": "{\"ip\":\"216.67.163.10\",\"ok\":true,\"ms\":247}"
+    },
+    {
+      "seq": 104,
+      "timestamp": "2026-06-06T06:44:00Z",
+      "actor": "user-1055",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"5.183.88.119\",\"ok\":true,\"ms\":779}"
+    },
+    {
+      "seq": 105,
+      "timestamp": "2026-06-15T13:11:00Z",
+      "actor": "user-1047",
+      "action": "export",
+      "detail": "{\"ip\":\"9.13.28.44\",\"ok\":true,\"ms\":581}"
+    },
+    {
+      "seq": 106,
+      "timestamp": "2026-06-24T02:56:00Z",
+      "actor": "user-1065",
+      "action": "login",
+      "detail": "{\"ip\":\"254.222.110.56\",\"ok\":true,\"ms\":584}"
+    },
+    {
+      "seq": 107,
+      "timestamp": "2026-06-26T03:11:00Z",
+      "actor": "user-1002",
+      "action": "export",
+      "detail": "{\"ip\":\"215.126.5.236\",\"ok\":true,\"ms\":176}"
+    },
+    {
+      "seq": 108,
+      "timestamp": "2026-06-04T01:09:00Z",
+      "actor": "user-1053",
+      "action": "create",
+      "detail": "{\"ip\":\"228.223.37.18\",\"ok\":true,\"ms\":482}"
+    },
+    {
+      "seq": 109,
+      "timestamp": "2026-06-07T14:20:00Z",
+      "actor": "user-1020",
+      "action": "export",
+      "detail": "{\"ip\":\"239.249.53.123\",\"ok\":true,\"ms\":175}"
+    },
+    {
+      "seq": 110,
+      "timestamp": "2026-06-12T16:17:00Z",
+      "actor": "user-1020",
+      "action": "login",
+      "detail": "{\"ip\":\"70.243.37.120\",\"ok\":true,\"ms\":857}"
+    },
+    {
+      "seq": 111,
+      "timestamp": "2026-06-16T15:06:00Z",
+      "actor": "user-1020",
+      "action": "login",
+      "detail": "{\"ip\":\"5.251.27.245\",\"ok\":true,\"ms\":204}"
+    },
+    {
+      "seq": 112,
+      "timestamp": "2026-06-30T11:50:00Z",
+      "actor": "user-1023",
+      "action": "update",
+      "detail": "{\"ip\":\"107.110.227.153\",\"ok\":true,\"ms\":738}"
+    },
+    {
+      "seq": 113,
+      "timestamp": "2026-06-07T03:23:00Z",
+      "actor": "user-1065",
+      "action": "create",
+      "detail": "{\"ip\":\"7.47.182.156\",\"ok\":true,\"ms\":55}"
+    },
+    {
+      "seq": 114,
+      "timestamp": "2026-06-19T07:02:00Z",
+      "actor": "user-1057",
+      "action": "update",
+      "detail": "{\"ip\":\"3.42.226.26\",\"ok\":true,\"ms\":484}"
+    },
+    {
+      "seq": 115,
+      "timestamp": "2026-06-06T08:21:00Z",
+      "actor": "user-1048",
+      "action": "export",
+      "detail": "{\"ip\":\"192.37.130.208\",\"ok\":true,\"ms\":110}"
+    },
+    {
+      "seq": 116,
+      "timestamp": "2026-06-20T03:53:00Z",
+      "actor": "user-1060",
+      "action": "update",
+      "detail": "{\"ip\":\"16.54.74.100\",\"ok\":true,\"ms\":546}"
+    },
+    {
+      "seq": 117,
+      "timestamp": "2026-06-14T22:14:00Z",
+      "actor": "user-1049",
+      "action": "update",
+      "detail": "{\"ip\":\"181.114.20.46\",\"ok\":true,\"ms\":672}"
+    },
+    {
+      "seq": 118,
+      "timestamp": "2026-06-02T13:51:00Z",
+      "actor": "user-1064",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"239.157.57.210\",\"ok\":true,\"ms\":407}"
+    },
+    {
+      "seq": 119,
+      "timestamp": "2026-06-26T21:58:00Z",
+      "actor": "user-1042",
+      "action": "update",
+      "detail": "{\"ip\":\"231.172.45.226\",\"ok\":true,\"ms\":643}"
+    },
+    {
+      "seq": 120,
+      "timestamp": "2026-06-02T08:57:00Z",
+      "actor": "user-1039",
+      "action": "update",
+      "detail": "{\"ip\":\"98.212.168.226\",\"ok\":true,\"ms\":580}"
+    },
+    {
+      "seq": 121,
+      "timestamp": "2026-06-14T06:17:00Z",
+      "actor": "user-1031",
+      "action": "update",
+      "detail": "{\"ip\":\"112.239.137.24\",\"ok\":true,\"ms\":278}"
+    },
+    {
+      "seq": 122,
+      "timestamp": "2026-06-05T15:15:00Z",
+      "actor": "user-1001",
+      "action": "export",
+      "detail": "{\"ip\":\"241.210.169.68\",\"ok\":true,\"ms\":817}"
+    },
+    {
+      "seq": 123,
+      "timestamp": "2026-06-28T02:55:00Z",
+      "actor": "user-1052",
+      "action": "export",
+      "detail": "{\"ip\":\"168.70.51.73\",\"ok\":false,\"ms\":584}"
+    },
+    {
+      "seq": 124,
+      "timestamp": "2026-06-19T18:38:00Z",
+      "actor": "user-1047",
+      "action": "update",
+      "detail": "{\"ip\":\"51.32.27.97\",\"ok\":true,\"ms\":415}"
+    },
+    {
+      "seq": 125,
+      "timestamp": "2026-06-17T13:01:00Z",
+      "actor": "user-1029",
+      "action": "delete",
+      "detail": "{\"ip\":\"223.228.59.22\",\"ok\":true,\"ms\":455}"
+    },
+    {
+      "seq": 126,
+      "timestamp": "2026-06-16T15:02:00Z",
+      "actor": "user-1016",
+      "action": "create",
+      "detail": "{\"ip\":\"6.75.84.113\",\"ok\":true,\"ms\":456}"
+    },
+    {
+      "seq": 127,
+      "timestamp": "2026-06-14T21:54:00Z",
+      "actor": "user-1065",
+      "action": "update",
+      "detail": "{\"ip\":\"181.36.205.160\",\"ok\":true,\"ms\":21}"
+    },
+    {
+      "seq": 128,
+      "timestamp": "2026-06-16T00:51:00Z",
+      "actor": "user-1005",
+      "action": "create",
+      "detail": "{\"ip\":\"193.164.86.106\",\"ok\":true,\"ms\":394}"
+    },
+    {
+      "seq": 129,
+      "timestamp": "2026-06-26T22:21:00Z",
+      "actor": "user-1014",
+      "action": "create",
+      "detail": "{\"ip\":\"5.243.237.254\",\"ok\":true,\"ms\":273}"
+    },
+    {
+      "seq": 130,
+      "timestamp": "2026-06-13T23:00:00Z",
+      "actor": "user-1038",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"189.247.235.228\",\"ok\":true,\"ms\":213}"
+    },
+    {
+      "seq": 131,
+      "timestamp": "2026-06-06T23:55:00Z",
+      "actor": "user-1028",
+      "action": "update",
+      "detail": "{\"ip\":\"131.99.174.182\",\"ok\":true,\"ms\":53}"
+    },
+    {
+      "seq": 132,
+      "timestamp": "2026-06-03T08:06:00Z",
+      "actor": "user-1052",
+      "action": "create",
+      "detail": "{\"ip\":\"205.49.58.135\",\"ok\":true,\"ms\":520}"
+    },
+    {
+      "seq": 133,
+      "timestamp": "2026-06-10T02:34:00Z",
+      "actor": "user-1035",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"92.62.100.165\",\"ok\":true,\"ms\":392}"
+    },
+    {
+      "seq": 134,
+      "timestamp": "2026-06-28T01:08:00Z",
+      "actor": "user-1044",
+      "action": "export",
+      "detail": "{\"ip\":\"126.169.128.174\",\"ok\":true,\"ms\":752}"
+    },
+    {
+      "seq": 135,
+      "timestamp": "2026-06-02T19:30:00Z",
+      "actor": "user-1047",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"194.77.143.198\",\"ok\":false,\"ms\":410}"
+    },
+    {
+      "seq": 136,
+      "timestamp": "2026-06-28T10:35:00Z",
+      "actor": "user-1025",
+      "action": "delete",
+      "detail": "{\"ip\":\"177.181.33.187\",\"ok\":true,\"ms\":835}"
+    },
+    {
+      "seq": 137,
+      "timestamp": "2026-06-10T03:37:00Z",
+      "actor": "user-1056",
+      "action": "login",
+      "detail": "{\"ip\":\"255.35.255.17\",\"ok\":true,\"ms\":100}"
+    },
+    {
+      "seq": 138,
+      "timestamp": "2026-06-14T05:37:00Z",
+      "actor": "user-1062",
+      "action": "login",
+      "detail": "{\"ip\":\"2.65.25.240\",\"ok\":true,\"ms\":703}"
+    },
+    {
+      "seq": 139,
+      "timestamp": "2026-06-26T08:13:00Z",
+      "actor": "user-1017",
+      "action": "create",
+      "detail": "{\"ip\":\"184.185.149.171\",\"ok\":true,\"ms\":96}"
+    },
+    {
+      "seq": 140,
+      "timestamp": "2026-06-25T07:01:00Z",
+      "actor": "user-1028",
+      "action": "create",
+      "detail": "{\"ip\":\"115.245.212.171\",\"ok\":true,\"ms\":426}"
+    },
+    {
+      "seq": 141,
+      "timestamp": "2026-06-30T21:52:00Z",
+      "actor": "user-1020",
+      "action": "export",
+      "detail": "{\"ip\":\"246.7.74.219\",\"ok\":true,\"ms\":192}"
+    },
+    {
+      "seq": 142,
+      "timestamp": "2026-06-11T01:58:00Z",
+      "actor": "user-1041",
+      "action": "export",
+      "detail": "{\"ip\":\"73.21.51.130\",\"ok\":true,\"ms\":272}"
+    },
+    {
+      "seq": 143,
+      "timestamp": "2026-06-13T00:58:00Z",
+      "actor": "user-1067",
+      "action": "export",
+      "detail": "{\"ip\":\"98.131.30.80\",\"ok\":true,\"ms\":659}"
+    },
+    {
+      "seq": 144,
+      "timestamp": "2026-06-14T07:33:00Z",
+      "actor": "user-1013",
+      "action": "update",
+      "detail": "{\"ip\":\"82.10.63.119\",\"ok\":true,\"ms\":320}"
+    },
+    {
+      "seq": 145,
+      "timestamp": "2026-06-14T02:58:00Z",
+      "actor": "user-1032",
+      "action": "export",
+      "detail": "{\"ip\":\"25.135.166.77\",\"ok\":true,\"ms\":18}"
+    },
+    {
+      "seq": 146,
+      "timestamp": "2026-06-02T17:34:00Z",
+      "actor": "user-1028",
+      "action": "login",
+      "detail": "{\"ip\":\"204.240.73.64\",\"ok\":true,\"ms\":861}"
+    },
+    {
+      "seq": 147,
+      "timestamp": "2026-06-26T02:23:00Z",
+      "actor": "user-1014",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"47.44.208.121\",\"ok\":true,\"ms\":487}"
+    },
+    {
+      "seq": 148,
+      "timestamp": "2026-06-28T17:03:00Z",
+      "actor": "user-1037",
+      "action": "delete",
+      "detail": "{\"ip\":\"195.136.142.246\",\"ok\":true,\"ms\":513}"
+    },
+    {
+      "seq": 149,
+      "timestamp": "2026-06-17T10:37:00Z",
+      "actor": "user-1066",
+      "action": "create",
+      "detail": "{\"ip\":\"195.142.191.211\",\"ok\":true,\"ms\":551}"
+    },
+    {
+      "seq": 150,
+      "timestamp": "2026-06-13T23:23:00Z",
+      "actor": "user-1006",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"227.50.132.237\",\"ok\":true,\"ms\":695}"
+    },
+    {
+      "seq": 151,
+      "timestamp": "2026-06-27T20:00:00Z",
+      "actor": "user-1051",
+      "action": "delete",
+      "detail": "{\"ip\":\"155.100.231.15\",\"ok\":false,\"ms\":849}"
+    },
+    {
+      "seq": 152,
+      "timestamp": "2026-06-17T07:53:00Z",
+      "actor": "user-1002",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"68.161.100.41\",\"ok\":true,\"ms\":668}"
+    },
+    {
+      "seq": 153,
+      "timestamp": "2026-06-02T18:57:00Z",
+      "actor": "user-1058",
+      "action": "login",
+      "detail": "{\"ip\":\"131.215.191.15\",\"ok\":true,\"ms\":454}"
+    },
+    {
+      "seq": 154,
+      "timestamp": "2026-06-04T13:03:00Z",
+      "actor": "user-1038",
+      "action": "export",
+      "detail": "{\"ip\":\"80.194.45.54\",\"ok\":true,\"ms\":114}"
+    },
+    {
+      "seq": 155,
+      "timestamp": "2026-06-11T09:16:00Z",
+      "actor": "user-1040",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"188.201.154.101\",\"ok\":false,\"ms\":532}"
+    },
+    {
+      "seq": 156,
+      "timestamp": "2026-06-29T08:43:00Z",
+      "actor": "user-1046",
+      "action": "create",
+      "detail": "{\"ip\":\"194.124.218.8\",\"ok\":true,\"ms\":289}"
+    },
+    {
+      "seq": 157,
+      "timestamp": "2026-06-13T02:44:00Z",
+      "actor": "user-1050",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"169.169.1.71\",\"ok\":true,\"ms\":206}"
+    },
+    {
+      "seq": 158,
+      "timestamp": "2026-06-02T08:40:00Z",
+      "actor": "user-1032",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"5.59.145.146\",\"ok\":true,\"ms\":518}"
+    },
+    {
+      "seq": 159,
+      "timestamp": "2026-06-25T06:58:00Z",
+      "actor": "user-1020",
+      "action": "create",
+      "detail": "{\"ip\":\"180.29.80.153\",\"ok\":true,\"ms\":389}"
+    },
+    {
+      "seq": 160,
+      "timestamp": "2026-06-07T16:31:00Z",
+      "actor": "user-1030",
+      "action": "update",
+      "detail": "{\"ip\":\"102.255.159.50\",\"ok\":true,\"ms\":111}"
+    },
+    {
+      "seq": 161,
+      "timestamp": "2026-06-15T08:36:00Z",
+      "actor": "user-1036",
+      "action": "update",
+      "detail": "{\"ip\":\"189.202.215.10\",\"ok\":true,\"ms\":849}"
+    },
+    {
+      "seq": 162,
+      "timestamp": "2026-06-07T23:06:00Z",
+      "actor": "user-1035",
+      "action": "export",
+      "detail": "{\"ip\":\"91.134.167.71\",\"ok\":true,\"ms\":632}"
+    },
+    {
+      "seq": 163,
+      "timestamp": "2026-06-27T10:47:00Z",
+      "actor": "user-1042",
+      "action": "create",
+      "detail": "{\"ip\":\"91.168.199.56\",\"ok\":false,\"ms\":428}"
+    },
+    {
+      "seq": 164,
+      "timestamp": "2026-06-13T07:02:00Z",
+      "actor": "user-1037",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"225.131.42.36\",\"ok\":false,\"ms\":623}"
+    },
+    {
+      "seq": 165,
+      "timestamp": "2026-06-28T07:52:00Z",
+      "actor": "user-1042",
+      "action": "create",
+      "detail": "{\"ip\":\"251.22.169.14\",\"ok\":true,\"ms\":810}"
+    },
+    {
+      "seq": 166,
+      "timestamp": "2026-06-22T09:55:00Z",
+      "actor": "user-1008",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"67.1.220.21\",\"ok\":true,\"ms\":93}"
+    },
+    {
+      "seq": 167,
+      "timestamp": "2026-06-08T18:45:00Z",
+      "actor": "user-1022",
+      "action": "export",
+      "detail": "{\"ip\":\"49.114.192.179\",\"ok\":true,\"ms\":367}"
+    },
+    {
+      "seq": 168,
+      "timestamp": "2026-06-09T11:55:00Z",
+      "actor": "user-1000",
+      "action": "login",
+      "detail": "{\"ip\":\"74.152.68.81\",\"ok\":true,\"ms\":444}"
+    },
+    {
+      "seq": 169,
+      "timestamp": "2026-06-28T06:44:00Z",
+      "actor": "user-1047",
+      "action": "update",
+      "detail": "{\"ip\":\"98.203.25.107\",\"ok\":false,\"ms\":469}"
+    },
+    {
+      "seq": 170,
+      "timestamp": "2026-06-07T06:15:00Z",
+      "actor": "user-1003",
+      "action": "delete",
+      "detail": "{\"ip\":\"253.171.65.172\",\"ok\":true,\"ms\":219}"
+    },
+    {
+      "seq": 171,
+      "timestamp": "2026-06-01T12:19:00Z",
+      "actor": "user-1022",
+      "action": "export",
+      "detail": "{\"ip\":\"144.187.214.151\",\"ok\":true,\"ms\":551}"
+    },
+    {
+      "seq": 172,
+      "timestamp": "2026-06-22T03:27:00Z",
+      "actor": "user-1048",
+      "action": "create",
+      "detail": "{\"ip\":\"229.126.174.232\",\"ok\":true,\"ms\":391}"
+    },
+    {
+      "seq": 173,
+      "timestamp": "2026-06-02T06:01:00Z",
+      "actor": "user-1010",
+      "action": "create",
+      "detail": "{\"ip\":\"248.128.247.39\",\"ok\":true,\"ms\":34}"
+    },
+    {
+      "seq": 174,
+      "timestamp": "2026-06-15T11:45:00Z",
+      "actor": "user-1058",
+      "action": "delete",
+      "detail": "{\"ip\":\"4.201.87.190\",\"ok\":true,\"ms\":609}"
+    },
+    {
+      "seq": 175,
+      "timestamp": "2026-06-06T04:36:00Z",
+      "actor": "user-1070",
+      "action": "create",
+      "detail": "{\"ip\":\"88.220.229.238\",\"ok\":true,\"ms\":576}"
+    },
+    {
+      "seq": 176,
+      "timestamp": "2026-06-21T17:57:00Z",
+      "actor": "user-1022",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"130.115.201.11\",\"ok\":true,\"ms\":113}"
+    },
+    {
+      "seq": 177,
+      "timestamp": "2026-06-12T12:12:00Z",
+      "actor": "user-1018",
+      "action": "export",
+      "detail": "{\"ip\":\"7.135.227.3\",\"ok\":true,\"ms\":505}"
+    },
+    {
+      "seq": 178,
+      "timestamp": "2026-06-03T02:38:00Z",
+      "actor": "user-1015",
+      "action": "update",
+      "detail": "{\"ip\":\"118.213.210.7\",\"ok\":true,\"ms\":50}"
+    },
+    {
+      "seq": 179,
+      "timestamp": "2026-06-06T15:22:00Z",
+      "actor": "user-1032",
+      "action": "delete",
+      "detail": "{\"ip\":\"177.175.236.156\",\"ok\":true,\"ms\":295}"
+    },
+    {
+      "seq": 180,
+      "timestamp": "2026-06-08T13:42:00Z",
+      "actor": "user-1042",
+      "action": "create",
+      "detail": "{\"ip\":\"190.217.49.40\",\"ok\":true,\"ms\":199}"
+    },
+    {
+      "seq": 181,
+      "timestamp": "2026-06-27T21:35:00Z",
+      "actor": "user-1027",
+      "action": "login",
+      "detail": "{\"ip\":\"21.146.34.161\",\"ok\":true,\"ms\":459}"
+    },
+    {
+      "seq": 182,
+      "timestamp": "2026-06-07T04:44:00Z",
+      "actor": "user-1046",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"246.154.9.36\",\"ok\":true,\"ms\":831}"
+    },
+    {
+      "seq": 183,
+      "timestamp": "2026-06-05T22:36:00Z",
+      "actor": "user-1002",
+      "action": "login",
+      "detail": "{\"ip\":\"60.240.115.195\",\"ok\":true,\"ms\":356}"
+    },
+    {
+      "seq": 184,
+      "timestamp": "2026-06-21T13:39:00Z",
+      "actor": "user-1022",
+      "action": "create",
+      "detail": "{\"ip\":\"122.231.219.240\",\"ok\":true,\"ms\":311}"
+    },
+    {
+      "seq": 185,
+      "timestamp": "2026-06-24T16:50:00Z",
+      "actor": "user-1035",
+      "action": "delete",
+      "detail": "{\"ip\":\"88.207.204.164\",\"ok\":true,\"ms\":150}"
+    },
+    {
+      "seq": 186,
+      "timestamp": "2026-06-19T20:47:00Z",
+      "actor": "user-1024",
+      "action": "export",
+      "detail": "{\"ip\":\"3.160.227.211\",\"ok\":true,\"ms\":730}"
+    },
+    {
+      "seq": 187,
+      "timestamp": "2026-06-02T06:41:00Z",
+      "actor": "user-1064",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"154.57.170.48\",\"ok\":true,\"ms\":36}"
+    },
+    {
+      "seq": 188,
+      "timestamp": "2026-06-22T00:04:00Z",
+      "actor": "user-1005",
+      "action": "export",
+      "detail": "{\"ip\":\"204.93.62.26\",\"ok\":true,\"ms\":410}"
+    },
+    {
+      "seq": 189,
+      "timestamp": "2026-06-05T04:11:00Z",
+      "actor": "user-1001",
+      "action": "delete",
+      "detail": "{\"ip\":\"87.79.157.235\",\"ok\":true,\"ms\":488}"
+    },
+    {
+      "seq": 190,
+      "timestamp": "2026-06-30T01:16:00Z",
+      "actor": "user-1040",
+      "action": "update",
+      "detail": "{\"ip\":\"65.39.252.30\",\"ok\":true,\"ms\":358}"
+    },
+    {
+      "seq": 191,
+      "timestamp": "2026-06-17T20:09:00Z",
+      "actor": "user-1048",
+      "action": "update",
+      "detail": "{\"ip\":\"217.116.81.179\",\"ok\":true,\"ms\":594}"
+    },
+    {
+      "seq": 192,
+      "timestamp": "2026-06-27T20:09:00Z",
+      "actor": "user-1002",
+      "action": "create",
+      "detail": "{\"ip\":\"159.50.101.40\",\"ok\":false,\"ms\":220}"
+    },
+    {
+      "seq": 193,
+      "timestamp": "2026-06-22T03:51:00Z",
+      "actor": "user-1020",
+      "action": "export",
+      "detail": "{\"ip\":\"252.88.255.195\",\"ok\":true,\"ms\":400}"
+    },
+    {
+      "seq": 194,
+      "timestamp": "2026-06-09T09:58:00Z",
+      "actor": "user-1036",
+      "action": "create",
+      "detail": "{\"ip\":\"220.42.40.181\",\"ok\":true,\"ms\":505}"
+    },
+    {
+      "seq": 195,
+      "timestamp": "2026-06-11T10:56:00Z",
+      "actor": "user-1027",
+      "action": "export",
+      "detail": "{\"ip\":\"31.238.63.217\",\"ok\":true,\"ms\":897}"
+    },
+    {
+      "seq": 196,
+      "timestamp": "2026-06-02T16:39:00Z",
+      "actor": "user-1019",
+      "action": "update",
+      "detail": "{\"ip\":\"139.111.239.14\",\"ok\":true,\"ms\":241}"
+    },
+    {
+      "seq": 197,
+      "timestamp": "2026-06-17T23:35:00Z",
+      "actor": "user-1020",
+      "action": "update",
+      "detail": "{\"ip\":\"215.250.201.28\",\"ok\":true,\"ms\":71}"
+    },
+    {
+      "seq": 198,
+      "timestamp": "2026-06-01T22:39:00Z",
+      "actor": "user-1061",
+      "action": "update",
+      "detail": "{\"ip\":\"170.26.90.191\",\"ok\":true,\"ms\":274}"
+    },
+    {
+      "seq": 199,
+      "timestamp": "2026-06-23T18:21:00Z",
+      "actor": "user-1028",
+      "action": "create",
+      "detail": "{\"ip\":\"159.66.87.44\",\"ok\":true,\"ms\":620}"
+    },
+    {
+      "seq": 200,
+      "timestamp": "2026-06-28T19:12:00Z",
+      "actor": "user-1055",
+      "action": "login",
+      "detail": "{\"ip\":\"17.117.238.86\",\"ok\":true,\"ms\":637}"
+    },
+    {
+      "seq": 201,
+      "timestamp": "2026-06-12T11:28:00Z",
+      "actor": "user-1035",
+      "action": "update",
+      "detail": "{\"ip\":\"91.251.116.249\",\"ok\":false,\"ms\":616}"
+    },
+    {
+      "seq": 202,
+      "timestamp": "2026-06-05T22:48:00Z",
+      "actor": "user-1000",
+      "action": "update",
+      "detail": "{\"ip\":\"156.42.22.240\",\"ok\":true,\"ms\":212}"
+    },
+    {
+      "seq": 203,
+      "timestamp": "2026-06-25T23:29:00Z",
+      "actor": "user-1008",
+      "action": "create",
+      "detail": "{\"ip\":\"195.125.176.161\",\"ok\":true,\"ms\":294}"
+    },
+    {
+      "seq": 204,
+      "timestamp": "2026-06-18T10:38:00Z",
+      "actor": "user-1019",
+      "action": "create",
+      "detail": "{\"ip\":\"35.243.112.220\",\"ok\":true,\"ms\":83}"
+    },
+    {
+      "seq": 205,
+      "timestamp": "2026-06-11T08:32:00Z",
+      "actor": "user-1037",
+      "action": "create",
+      "detail": "{\"ip\":\"232.100.1.116\",\"ok\":true,\"ms\":48}"
+    },
+    {
+      "seq": 206,
+      "timestamp": "2026-06-16T12:35:00Z",
+      "actor": "user-1000",
+      "action": "export",
+      "detail": "{\"ip\":\"71.245.84.131\",\"ok\":false,\"ms\":898}"
+    },
+    {
+      "seq": 207,
+      "timestamp": "2026-06-30T01:19:00Z",
+      "actor": "user-1060",
+      "action": "update",
+      "detail": "{\"ip\":\"190.142.62.60\",\"ok\":true,\"ms\":623}"
+    },
+    {
+      "seq": 208,
+      "timestamp": "2026-06-11T08:57:00Z",
+      "actor": "user-1029",
+      "action": "update",
+      "detail": "{\"ip\":\"141.54.17.190\",\"ok\":false,\"ms\":277}"
+    },
+    {
+      "seq": 209,
+      "timestamp": "2026-06-24T20:03:00Z",
+      "actor": "user-1007",
+      "action": "export",
+      "detail": "{\"ip\":\"33.43.62.21\",\"ok\":true,\"ms\":322}"
+    },
+    {
+      "seq": 210,
+      "timestamp": "2026-06-13T17:57:00Z",
+      "actor": "user-1040",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"63.48.94.178\",\"ok\":false,\"ms\":863}"
+    },
+    {
+      "seq": 211,
+      "timestamp": "2026-06-16T05:16:00Z",
+      "actor": "user-1003",
+      "action": "login",
+      "detail": "{\"ip\":\"125.0.79.251\",\"ok\":true,\"ms\":885}"
+    },
+    {
+      "seq": 212,
+      "timestamp": "2026-06-22T15:31:00Z",
+      "actor": "user-1006",
+      "action": "login",
+      "detail": "{\"ip\":\"47.199.29.143\",\"ok\":true,\"ms\":165}"
+    },
+    {
+      "seq": 213,
+      "timestamp": "2026-06-02T15:01:00Z",
+      "actor": "user-1007",
+      "action": "login",
+      "detail": "{\"ip\":\"17.86.216.50\",\"ok\":false,\"ms\":857}"
+    },
+    {
+      "seq": 214,
+      "timestamp": "2026-06-13T18:33:00Z",
+      "actor": "user-1034",
+      "action": "create",
+      "detail": "{\"ip\":\"91.217.92.244\",\"ok\":false,\"ms\":708}"
+    },
+    {
+      "seq": 215,
+      "timestamp": "2026-06-11T08:37:00Z",
+      "actor": "user-1051",
+      "action": "create",
+      "detail": "{\"ip\":\"174.116.237.122\",\"ok\":true,\"ms\":806}"
+    },
+    {
+      "seq": 216,
+      "timestamp": "2026-06-08T08:35:00Z",
+      "actor": "user-1006",
+      "action": "create",
+      "detail": "{\"ip\":\"211.251.155.179\",\"ok\":true,\"ms\":220}"
+    },
+    {
+      "seq": 217,
+      "timestamp": "2026-06-23T18:48:00Z",
+      "actor": "user-1017",
+      "action": "update",
+      "detail": "{\"ip\":\"82.253.122.43\",\"ok\":true,\"ms\":839}"
+    },
+    {
+      "seq": 218,
+      "timestamp": "2026-06-15T11:28:00Z",
+      "actor": "user-1042",
+      "action": "delete",
+      "detail": "{\"ip\":\"152.195.78.148\",\"ok\":true,\"ms\":341}"
+    },
+    {
+      "seq": 219,
+      "timestamp": "2026-06-28T05:02:00Z",
+      "actor": "user-1048",
+      "action": "login",
+      "detail": "{\"ip\":\"186.148.179.2\",\"ok\":true,\"ms\":170}"
+    },
+    {
+      "seq": 220,
+      "timestamp": "2026-06-19T14:43:00Z",
+      "actor": "user-1040",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"28.56.98.5\",\"ok\":true,\"ms\":788}"
+    },
+    {
+      "seq": 221,
+      "timestamp": "2026-06-10T05:30:00Z",
+      "actor": "user-1038",
+      "action": "export",
+      "detail": "{\"ip\":\"123.142.222.242\",\"ok\":true,\"ms\":10}"
+    },
+    {
+      "seq": 222,
+      "timestamp": "2026-06-10T07:32:00Z",
+      "actor": "user-1050",
+      "action": "create",
+      "detail": "{\"ip\":\"75.140.226.162\",\"ok\":true,\"ms\":175}"
+    },
+    {
+      "seq": 223,
+      "timestamp": "2026-06-01T10:10:00Z",
+      "actor": "user-1025",
+      "action": "create",
+      "detail": "{\"ip\":\"112.88.20.50\",\"ok\":true,\"ms\":390}"
+    },
+    {
+      "seq": 224,
+      "timestamp": "2026-06-11T19:03:00Z",
+      "actor": "user-1042",
+      "action": "create",
+      "detail": "{\"ip\":\"212.15.63.146\",\"ok\":true,\"ms\":830}"
+    },
+    {
+      "seq": 225,
+      "timestamp": "2026-06-21T07:49:00Z",
+      "actor": "user-1021",
+      "action": "delete",
+      "detail": "{\"ip\":\"162.66.117.37\",\"ok\":true,\"ms\":746}"
+    },
+    {
+      "seq": 226,
+      "timestamp": "2026-06-18T18:30:00Z",
+      "actor": "user-1062",
+      "action": "login",
+      "detail": "{\"ip\":\"88.122.41.250\",\"ok\":true,\"ms\":65}"
+    },
+    {
+      "seq": 227,
+      "timestamp": "2026-06-12T03:51:00Z",
+      "actor": "user-1066",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"221.97.146.114\",\"ok\":true,\"ms\":315}"
+    },
+    {
+      "seq": 228,
+      "timestamp": "2026-06-29T04:28:00Z",
+      "actor": "user-1031",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"229.83.179.211\",\"ok\":true,\"ms\":797}"
+    },
+    {
+      "seq": 229,
+      "timestamp": "2026-06-25T09:55:00Z",
+      "actor": "user-1059",
+      "action": "update",
+      "detail": "{\"ip\":\"121.207.122.111\",\"ok\":true,\"ms\":101}"
+    },
+    {
+      "seq": 230,
+      "timestamp": "2026-06-28T03:32:00Z",
+      "actor": "user-1065",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"146.59.21.25\",\"ok\":true,\"ms\":94}"
+    },
+    {
+      "seq": 231,
+      "timestamp": "2026-06-25T06:16:00Z",
+      "actor": "user-1068",
+      "action": "export",
+      "detail": "{\"ip\":\"248.177.160.228\",\"ok\":true,\"ms\":238}"
+    },
+    {
+      "seq": 232,
+      "timestamp": "2026-06-12T13:03:00Z",
+      "actor": "user-1018",
+      "action": "export",
+      "detail": "{\"ip\":\"178.143.103.166\",\"ok\":true,\"ms\":495}"
+    },
+    {
+      "seq": 233,
+      "timestamp": "2026-06-30T18:54:00Z",
+      "actor": "user-1028",
+      "action": "login",
+      "detail": "{\"ip\":\"102.27.1.65\",\"ok\":true,\"ms\":197}"
+    },
+    {
+      "seq": 234,
+      "timestamp": "2026-06-14T18:47:00Z",
+      "actor": "user-1033",
+      "action": "login",
+      "detail": "{\"ip\":\"230.169.58.203\",\"ok\":true,\"ms\":473}"
+    },
+    {
+      "seq": 235,
+      "timestamp": "2026-06-05T15:56:00Z",
+      "actor": "user-1015",
+      "action": "update",
+      "detail": "{\"ip\":\"44.235.171.236\",\"ok\":true,\"ms\":551}"
+    },
+    {
+      "seq": 236,
+      "timestamp": "2026-06-17T16:13:00Z",
+      "actor": "user-1029",
+      "action": "export",
+      "detail": "{\"ip\":\"184.123.92.165\",\"ok\":true,\"ms\":785}"
+    },
+    {
+      "seq": 237,
+      "timestamp": "2026-06-07T09:19:00Z",
+      "actor": "user-1001",
+      "action": "export",
+      "detail": "{\"ip\":\"164.194.118.146\",\"ok\":true,\"ms\":878}"
+    },
+    {
+      "seq": 238,
+      "timestamp": "2026-06-30T22:48:00Z",
+      "actor": "user-1068",
+      "action": "export",
+      "detail": "{\"ip\":\"82.120.221.95\",\"ok\":true,\"ms\":79}"
+    },
+    {
+      "seq": 239,
+      "timestamp": "2026-06-27T18:23:00Z",
+      "actor": "user-1015",
+      "action": "delete",
+      "detail": "{\"ip\":\"47.92.197.121\",\"ok\":true,\"ms\":463}"
+    },
+    {
+      "seq": 240,
+      "timestamp": "2026-06-28T15:24:00Z",
+      "actor": "user-1006",
+      "action": "update",
+      "detail": "{\"ip\":\"69.86.201.53\",\"ok\":true,\"ms\":304}"
+    },
+    {
+      "seq": 241,
+      "timestamp": "2026-06-11T23:08:00Z",
+      "actor": "user-1061",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"90.64.186.187\",\"ok\":true,\"ms\":246}"
+    },
+    {
+      "seq": 242,
+      "timestamp": "2026-06-04T21:04:00Z",
+      "actor": "user-1068",
+      "action": "update",
+      "detail": "{\"ip\":\"37.176.246.156\",\"ok\":false,\"ms\":585}"
+    },
+    {
+      "seq": 243,
+      "timestamp": "2026-06-27T17:41:00Z",
+      "actor": "user-1055",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"14.17.130.197\",\"ok\":true,\"ms\":864}"
+    },
+    {
+      "seq": 244,
+      "timestamp": "2026-06-03T11:35:00Z",
+      "actor": "user-1052",
+      "action": "login",
+      "detail": "{\"ip\":\"8.230.211.115\",\"ok\":true,\"ms\":409}"
+    },
+    {
+      "seq": 245,
+      "timestamp": "2026-06-01T07:01:00Z",
+      "actor": "user-1031",
+      "action": "update",
+      "detail": "{\"ip\":\"116.63.3.16\",\"ok\":true,\"ms\":401}"
+    },
+    {
+      "seq": 246,
+      "timestamp": "2026-06-26T20:35:00Z",
+      "actor": "user-1008",
+      "action": "permission.grant",
+      "detail": "{\"ip\":\"149.77.77.59\",\"ok\":false,\"ms\":167}"
+    },
+    {
+      "seq": 247,
+      "timestamp": "2026-06-20T15:45:00Z",
+      "actor": "user-1009",
+      "action": "delete",
+      "detail": "{\"ip\":\"225.78.231.97\",\"ok\":true,\"ms\":489}"
+    },
+    {
+      "seq": 248,
+      "timestamp": "2026-06-01T22:12:00Z",
+      "actor": "user-1066",
+      "action": "update",
+      "detail": "{\"ip\":\"24.192.195.230\",\"ok\":true,\"ms\":9}"
+    },
+    {
+      "seq": 249,
+      "timestamp": "2026-06-25T22:04:00Z",
+      "actor": "user-1067",
+      "action": "create",
+      "detail": "{\"ip\":\"46.158.240.198\",\"ok\":true,\"ms\":532}"
+    },
+    {
+      "seq": 250,
+      "timestamp": "2026-06-05T00:13:00Z",
+      "actor": "user-1007",
+      "action": "create",
+      "detail": "{\"ip\":\"60.31.50.240\",\"ok\":true,\"ms\":118}"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "pageSize": 100,
+    "total": 250,
+    "hasMore": true
+  }
+}

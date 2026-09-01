@@ -20,12 +20,7 @@ export interface PathSelectorProps {
  *
  * Hidden entirely when the input exposes no addressable paths.
  */
-export default function PathSelector({
-  options,
-  value,
-  onChange,
-  disabled,
-}: PathSelectorProps) {
+export default function PathSelector({ options, value, onChange, disabled }: PathSelectorProps) {
   if (options.length === 0) return null;
 
   const labels = options.map((option) => option.label);
@@ -33,7 +28,7 @@ export default function PathSelector({
   return (
     <Autocomplete
       size="small"
-      sx={{ minWidth: 280, maxWidth: 420 }}
+      sx={{ minWidth: 280, maxWidth: 420, scrollY: "scroll" }}
       options={labels}
       value={value === "" ? null : value}
       onChange={(_event, next) => onChange(next ?? "")}
@@ -42,9 +37,7 @@ export default function PathSelector({
       // Large documents: virtualize-friendly cap on rendered matches.
       filterOptions={(opts, state) => {
         const query = state.inputValue.toLowerCase();
-        const filtered = query
-          ? opts.filter((o) => o.toLowerCase().includes(query))
-          : opts;
+        const filtered = query ? opts.filter((o) => o.toLowerCase().includes(query)) : opts;
         return filtered.slice(0, 100);
       }}
       renderInput={(params) => (

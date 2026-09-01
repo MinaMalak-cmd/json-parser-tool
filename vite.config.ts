@@ -23,6 +23,8 @@ export default defineConfig({
             "@uiw/react-codemirror",
             "@codemirror/lang-json",
             "@codemirror/theme-one-dark",
+            "@codemirror/state",
+            "@codemirror/view",
           ],
         },
       },

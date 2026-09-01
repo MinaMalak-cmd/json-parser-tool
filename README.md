@@ -17,6 +17,10 @@ A fast, private, browser-only studio for working with JSON. **Parse**, **stringi
   API responses with a deeply nested stringified blob.
 - **Parallel editors** — an editable input editor and a read-only output
   editor, each collapsible/expandable.
+- **Find in both panes** — each editor has its own search box (`Ctrl`/`Cmd`+`F`,
+  or the magnifier in the pane header) that highlights every hit, shows a live
+  `n of m` counter, steps through matches with `Enter`/`Shift`+`Enter`, and has
+  an optional match-case toggle. The two panes search independently.
 - **Live validation** — every keystroke is validated; invalid JSON yields a
   descriptive, line/column-aware error message.
 - **Upload or paste** — drop in a `.json` file or paste directly.
@@ -67,11 +71,16 @@ src/
 │  ├─ properties.ts           # Object.keys helpers + property picking
 │  ├─ process.ts              # orchestrates parse/stringify + property selection
 │  └─ *.test.ts
+├─ core/search/               # framework-agnostic text search (pure, unit-tested)
+│  ├─ findMatches.ts          # literal, optionally case-sensitive match offsets
+│  └─ findMatches.test.ts
 ├─ features/jsonProcessor/    # the workspace feature
 │  ├─ useJsonProcessor.ts     # headless controller hook (all state lives here)
+│  ├─ useEditorSearch.ts      # headless per-pane search controller
 │  ├─ JsonProcessor.tsx       # composition of the toolbar + two editor panes
 │  ├─ sample.ts               # demo document
-│  └─ components/             # EditorPane, CodeEditor, ModeToggle,
+│  ├─ editor/                 # CodeMirror extensions (search highlighting)
+│  └─ components/             # EditorPane, CodeEditor, SearchBox, ModeToggle,
 │                             #   PropertySelector, FileUploadButton,
 │                             #   CopyButton, StatusStrip (+ tests)
 ├─ components/                # app shell: AppHeader, AppFooter
@@ -86,15 +95,22 @@ Everything else — validation status, available property keys, and the output �
 is _derived_ from those via the pure `core/json` functions. Components are thin
 and presentational.
 
+Search follows the same shape: `useEditorSearch` owns one pane's query and
+derives its matches from the pane's current text on every render, so an edit
+upstream can never leave a stale highlight behind. `EditorPane` mounts one
+instance per pane, which is why the input and output search independently.
+
 ## Testing
 
 Every feature is covered by tests:
 
 - **Unit tests** for the entire `core/json` engine (parse, validate, stringify,
-  deep-parse, property selection, orchestration).
+  deep-parse, property selection, orchestration) and for `core/search`.
+- **Hook tests** for the headless controllers (`useJsonProcessor`,
+  `useEditorSearch`).
 - **Component tests** for each UI piece (copy, upload, mode toggle, property
-  selector, status strip) and an **integration test** that drives the whole
-  workspace through the rendered UI.
+  selector, search box, status strip) and **integration tests** that drive the
+  whole workspace — including searching both panes — through the rendered UI.
 
 ```bash
 npm run test:run

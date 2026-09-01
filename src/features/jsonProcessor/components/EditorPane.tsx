@@ -1,4 +1,4 @@
-import { type ReactNode } from "react";
+import { type KeyboardEvent, type ReactNode } from "react";
 import {
   Box,
   Collapse,
@@ -10,8 +10,11 @@ import {
 } from "@mui/material";
 import UnfoldLessRoundedIcon from "@mui/icons-material/UnfoldLessRounded";
 import UnfoldMoreRoundedIcon from "@mui/icons-material/UnfoldMoreRounded";
+import SearchRoundedIcon from "@mui/icons-material/SearchRounded";
 import CodeEditor from "./CodeEditor";
 import CopyButton from "./CopyButton";
+import SearchBox from "./SearchBox";
+import { useEditorSearch } from "../useEditorSearch";
 
 export interface EditorPaneProps {
   title: string;
@@ -25,12 +28,21 @@ export interface EditorPaneProps {
   headerActions?: ReactNode;
   /** Optional status/error strip rendered under the editor. */
   footer?: ReactNode;
+  /**
+   * Short name used in the search box's labels and placeholder. Defaults to the
+   * lower-cased title, which is right for "Input" but not for a decorated title
+   * such as "Output · Parsed".
+   */
+  searchTarget?: string;
 }
 
 /**
- * A self-contained editor card: header with title, custom actions, copy and
- * collapse controls, plus a collapsible code editor body and optional footer.
- * Used for both the editable input and the read-only output.
+ * A self-contained editor card: header with title, custom actions, search,
+ * copy and collapse controls, plus a collapsible code editor body and optional
+ * footer. Used for both the editable input and the read-only output.
+ *
+ * Each pane owns its own search state, so the two panes can be searched for
+ * different terms at the same time.
  */
 export default function EditorPane({
   title,
@@ -42,10 +54,46 @@ export default function EditorPane({
   onToggleCollapse,
   headerActions,
   footer,
+  searchTarget,
 }: EditorPaneProps) {
+  const search = useEditorSearch(value);
+  const target = searchTarget ?? title.toLowerCase();
+
+  /**
+   * Reveal this pane's search box and put focus in it. Safe to call when the
+   * box is already open, where it simply re-focuses the query field.
+   */
+  const handleRequestSearch = () => {
+    // Searching a collapsed pane would highlight matches nobody can see.
+    if (collapsed) onToggleCollapse();
+    search.openSearch();
+  };
+
+  const handleToggleSearch = () => {
+    if (search.open) {
+      search.closeSearch();
+      return;
+    }
+    handleRequestSearch();
+  };
+
+  /**
+   * Cmd/Ctrl+F anywhere inside this pane targets *this* pane's search box, so
+   * the shortcut always acts on the editor the user is working in. The editor
+   * itself handles the key through its own keymap; this catches the rest of the
+   * card — header buttons, the footer, the search field on a repeat press.
+   */
+  const handlePaneKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.defaultPrevented) return;
+    if (event.key !== "f" || !(event.metaKey || event.ctrlKey)) return;
+    event.preventDefault();
+    handleRequestSearch();
+  };
+
   return (
     <Paper
       variant="outlined"
+      onKeyDown={handlePaneKeyDown}
       sx={{
         display: "flex",
         flexDirection: "column",
@@ -76,6 +124,22 @@ export default function EditorPane({
         </Typography>
         <Box sx={{ flexGrow: 1 }} />
         {headerActions}
+        <Tooltip title={search.open ? "Hide search bar" : `Find in ${target}`}>
+          <span>
+            <IconButton
+              size="small"
+              onClick={handleToggleSearch}
+              // Stays clickable while the bar is open so it can always be
+              // used to dismiss it, even if the pane has since been emptied.
+              disabled={!value && !search.open}
+              aria-label={`Find in ${target}`}
+              aria-pressed={search.open}
+              color={search.open ? "primary" : "default"}
+            >
+              <SearchRoundedIcon fontSize="small" />
+            </IconButton>
+          </span>
+        </Tooltip>
         <CopyButton value={value} label={`Copy ${title.toLowerCase()}`} />
         <Tooltip title={collapsed ? "Expand" : "Collapse"}>
           <IconButton
@@ -92,6 +156,23 @@ export default function EditorPane({
           </IconButton>
         </Tooltip>
       </Stack>
+
+      {search.open && (
+        <SearchBox
+          target={target}
+          query={search.query}
+          onQueryChange={search.setQuery}
+          caseSensitive={search.caseSensitive}
+          onToggleCaseSensitive={search.toggleCaseSensitive}
+          matchCount={search.matchCount}
+          activeIndex={search.activeIndex}
+          truncated={search.truncated}
+          onNext={search.goToNextMatch}
+          onPrevious={search.goToPreviousMatch}
+          onClose={search.closeSearch}
+          focusToken={search.focusToken}
+        />
+      )}
 
       <Collapse
         in={!collapsed}
@@ -110,6 +191,10 @@ export default function EditorPane({
             readOnly={readOnly}
             placeholder={placeholder}
             ariaLabel={title}
+            searchMatches={search.matches}
+            activeMatchIndex={search.activeIndex}
+            searchRevealToken={search.revealToken}
+            onRequestSearch={handleRequestSearch}
           />
         </Box>
       </Collapse>
