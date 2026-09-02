@@ -132,4 +132,40 @@ describe("SearchBox", () => {
       "true",
     );
   });
+
+  it("takes focus again when the focus token changes", async () => {
+    const props: SearchBoxProps = {
+      target: "input",
+      query: "id",
+      onQueryChange: vi.fn(),
+      caseSensitive: false,
+      onToggleCaseSensitive: vi.fn(),
+      matchCount: 3,
+      activeIndex: 0,
+      truncated: false,
+      onNext: vi.fn(),
+      onPrevious: vi.fn(),
+      onClose: vi.fn(),
+      focusToken: 1,
+    };
+    const { rerender } = renderWithTheme(<SearchBox {...props} />);
+
+    const field = screen.getByLabelText("Search input");
+    const elsewhere = screen.getByLabelText("Next match in input");
+    elsewhere.focus();
+    expect(field).not.toHaveFocus();
+
+    // A repeat find request bumps the token, pulling focus back to the query.
+    rerender(<SearchBox {...props} focusToken={2} />);
+    expect(field).toHaveFocus();
+  });
+
+  it("selects the existing query when re-focused so it can be replaced", () => {
+    setup({ query: "sku" });
+
+    const field = screen.getByLabelText("Search input") as HTMLInputElement;
+    expect(field).toHaveFocus();
+    expect(field.selectionStart).toBe(0);
+    expect(field.selectionEnd).toBe(3);
+  });
 });

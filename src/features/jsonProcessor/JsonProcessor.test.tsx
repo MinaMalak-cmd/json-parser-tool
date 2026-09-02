@@ -216,15 +216,89 @@ describe("JsonProcessor search", () => {
     expect(highlights("input")).toHaveLength(0);
   });
 
-  it("opens the input search with the find shortcut", async () => {
+  it("opens and focuses the input search box from inside the input editor", async () => {
     const user = userEvent.setup();
     await loadSample(user);
 
-    // The shortcut is handled by the editor, so focus must sit inside it.
+    // The shortcut acts on the pane holding focus, so focus must sit inside it.
     editorContent("input")?.focus();
     await user.keyboard("{Control>}f{/Control}");
 
-    expect(await screen.findByLabelText("Search input")).toBeInTheDocument();
+    const field = await screen.findByRole("textbox", { name: "Search input" });
+    expect(field).toHaveFocus();
+    // The other pane is left alone.
+    expect(
+      screen.queryByRole("textbox", { name: "Search output" }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("opens and focuses the output search box from inside the output editor", async () => {
+    const user = userEvent.setup();
+    await loadSample(user);
+
+    // The output editor is read-only; it still has to be focusable for the
+    // shortcut to reach it.
+    editorContent("output")?.focus();
+    await user.keyboard("{Meta>}f{/Meta}");
+
+    const field = await screen.findByRole("textbox", { name: "Search output" });
+    expect(field).toHaveFocus();
+    expect(
+      screen.queryByRole("textbox", { name: "Search input" }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("re-focuses an already-open search box on a repeat shortcut", async () => {
+    const user = userEvent.setup();
+    await loadSample(user);
+
+    await user.click(screen.getByRole("button", { name: "Find in input" }));
+    const field = screen.getByRole("textbox", { name: "Search input" });
+    await user.type(field, "sku");
+
+    // Focus moves back into the document, then the user presses find again.
+    editorContent("input")?.focus();
+    expect(field).not.toHaveFocus();
+
+    await user.keyboard("{Control>}f{/Control}");
+    expect(field).toHaveFocus();
+    // The query survives, and is selected so it can be replaced outright.
+    expect(field).toHaveValue("sku");
+    expect(screen.getByTestId("search-count-input")).toHaveTextContent(
+      "1 of 2",
+    );
+  });
+
+  it("targets the focused pane when both search boxes are open", async () => {
+    const user = userEvent.setup();
+    await loadSample(user);
+
+    await user.click(screen.getByRole("button", { name: "Find in input" }));
+    await user.click(screen.getByRole("button", { name: "Find in output" }));
+
+    const inputField = screen.getByRole("textbox", { name: "Search input" });
+    const outputField = screen.getByRole("textbox", { name: "Search output" });
+
+    editorContent("input")?.focus();
+    await user.keyboard("{Control>}f{/Control}");
+    expect(inputField).toHaveFocus();
+
+    editorContent("output")?.focus();
+    await user.keyboard("{Control>}f{/Control}");
+    expect(outputField).toHaveFocus();
+  });
+
+  it("opens the search box from the shortcut pressed outside the editor", async () => {
+    const user = userEvent.setup();
+    await loadSample(user);
+
+    // Focus on a header control of the input pane still targets that pane.
+    screen.getByRole("button", { name: "Copy input" }).focus();
+    await user.keyboard("{Control>}f{/Control}");
+
+    expect(
+      await screen.findByRole("textbox", { name: "Search input" }),
+    ).toHaveFocus();
   });
 
   it("clears highlights when the search box is closed", async () => {

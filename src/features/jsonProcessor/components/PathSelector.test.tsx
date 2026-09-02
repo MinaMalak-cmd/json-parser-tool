@@ -46,4 +46,30 @@ describe("PathSelector", () => {
     );
     expect(onChange).toHaveBeenCalledWith("data.getTitleV2.state");
   });
+
+  it("keeps long paths on one line and scrolls the list sideways", async () => {
+    const longLabel =
+      "data.getTitleV2.primaryImage.edges.node.reallyLongPropertyName";
+    const user = userEvent.setup();
+    renderWithTheme(
+      <PathSelector
+        options={[
+          ...OPTIONS,
+          { label: longLabel, segments: longLabel.split(".") },
+        ]}
+        value=""
+        onChange={() => {}}
+      />,
+    );
+
+    await user.click(screen.getByRole("combobox"));
+
+    // Deep paths must stay readable on a single line, with the list scrolling
+    // horizontally instead of wrapping them.
+    const option = screen.getByRole("option", { name: longLabel });
+    expect(getComputedStyle(option).whiteSpace).toBe("nowrap");
+    expect(getComputedStyle(screen.getByRole("listbox")).overflowX).toBe(
+      "auto",
+    );
+  });
 });

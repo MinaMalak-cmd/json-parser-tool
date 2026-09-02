@@ -144,4 +144,21 @@ describe("useEditorSearch", () => {
     expect(result.current.revealToken).toBe(before);
     expect(result.current.matchCount).toBe(4);
   });
+
+  it("bumps the focus token on every open request, including repeats", () => {
+    const { result } = renderHook(() => useEditorSearch("id id"));
+
+    const first = result.current.focusToken;
+    act(() => result.current.openSearch());
+    expect(result.current.focusToken).toBe(first + 1);
+
+    // Already open: the box must still be re-focused rather than ignored.
+    act(() => result.current.openSearch());
+    expect(result.current.focusToken).toBe(first + 2);
+    expect(result.current.open).toBe(true);
+
+    // Typing a query is not a focus request; the field already has focus.
+    act(() => result.current.setQuery("id"));
+    expect(result.current.focusToken).toBe(first + 2);
+  });
 });

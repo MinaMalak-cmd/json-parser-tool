@@ -14,13 +14,16 @@ A fast, private, browser-only studio for working with JSON. **Parse**, **stringi
 - **Extract any property by path** — a **searchable** selector lists every
   nested path in the document (e.g. `data.getTitleV2.state`). Type to filter,
   pick one, and only that value is extracted and unwrapped — perfect for huge
-  API responses with a deeply nested stringified blob.
+  API responses with a deeply nested stringified blob. Long paths stay on one
+  line: the list widens and scrolls sideways rather than wrapping them.
 - **Parallel editors** — an editable input editor and a read-only output
   editor, each collapsible/expandable.
-- **Find in both panes** — each editor has its own search box (`Ctrl`/`Cmd`+`F`,
-  or the magnifier in the pane header) that highlights every hit, shows a live
-  `n of m` counter, steps through matches with `Enter`/`Shift`+`Enter`, and has
-  an optional match-case toggle. The two panes search independently.
+- **Find in both panes** — each editor has its own search box that highlights
+  every hit, shows a live `n of m` counter, steps through matches with
+  `Enter`/`Shift`+`Enter`, and has an optional match-case toggle. The two panes
+  search independently. `Ctrl`/`Cmd`+`F` opens and focuses the box for whichever
+  pane you are in (a repeat press re-focuses it and selects the query), or use
+  the magnifier in the pane header.
 - **Live validation** — every keystroke is validated; invalid JSON yields a
   descriptive, line/column-aware error message.
 - **Upload or paste** — drop in a `.json` file or paste directly.

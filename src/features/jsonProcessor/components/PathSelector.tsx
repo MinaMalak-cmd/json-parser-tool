@@ -1,4 +1,4 @@
-import { Autocomplete, TextField } from "@mui/material";
+import { Autocomplete, autocompleteClasses, TextField } from "@mui/material";
 import AccountTreeRoundedIcon from "@mui/icons-material/AccountTreeRounded";
 import { InputAdornment } from "@mui/material";
 import type { PathOption } from "../../../core/json";
@@ -20,7 +20,12 @@ export interface PathSelectorProps {
  *
  * Hidden entirely when the input exposes no addressable paths.
  */
-export default function PathSelector({ options, value, onChange, disabled }: PathSelectorProps) {
+export default function PathSelector({
+  options,
+  value,
+  onChange,
+  disabled,
+}: PathSelectorProps) {
   if (options.length === 0) return null;
 
   const labels = options.map((option) => option.label);
@@ -28,7 +33,30 @@ export default function PathSelector({ options, value, onChange, disabled }: Pat
   return (
     <Autocomplete
       size="small"
-      sx={{ minWidth: 280, maxWidth: 420, scrollY: "scroll" }}
+      sx={{ minWidth: 280, maxWidth: 420 }}
+      slotProps={{
+        // Deeply nested paths produce long labels. Let the dropdown grow wider
+        // than the (narrow) field rather than wrapping them onto several lines,
+        // up to a cap that keeps it on screen.
+        popper: {
+          style: { width: "fit-content" },
+          sx: { minWidth: 280, maxWidth: "min(720px, 90vw)" },
+        },
+        listbox: {
+          sx: {
+            // Past that cap, labels scroll sideways instead of wrapping.
+            overflowX: "auto",
+            [`& .${autocompleteClasses.option}`]: {
+              whiteSpace: "nowrap",
+              overflow: "visible",
+              // Keeps the hover/selected highlight spanning the full scroll
+              // width instead of stopping at the visible edge.
+              width: "fit-content",
+              minWidth: "100%",
+            },
+          },
+        },
+      }}
       options={labels}
       value={value === "" ? null : value}
       onChange={(_event, next) => onChange(next ?? "")}
@@ -37,7 +65,9 @@ export default function PathSelector({ options, value, onChange, disabled }: Pat
       // Large documents: virtualize-friendly cap on rendered matches.
       filterOptions={(opts, state) => {
         const query = state.inputValue.toLowerCase();
-        const filtered = query ? opts.filter((o) => o.toLowerCase().includes(query)) : opts;
+        const filtered = query
+          ? opts.filter((o) => o.toLowerCase().includes(query))
+          : opts;
         return filtered.slice(0, 100);
       }}
       renderInput={(params) => (
